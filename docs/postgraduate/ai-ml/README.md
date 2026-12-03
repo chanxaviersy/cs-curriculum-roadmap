@@ -44,7 +44,7 @@ Specialised      Quantum Computing and AI
 **Resources.**
 - [MIT 6.390 Intro to Machine Learning](https://introml.mit.edu/fall26/info) — notes and labs
 - [An Introduction to Statistical Learning](https://www.statlearning.com/) — free PDF
-- [The Elements of Statistical Learning](https://hastie.su.domains/ElemStatLearn/) — the deeper reference
+- [The Elements of Statistical Learning](https://hastie.su.domains/ElemStatLearn/download.html) — free corrected PDF, the deeper reference
 - [scikit-learn User Guide](https://scikit-learn.org/stable/user_guide.html)
 - [Understanding Machine Learning (Shalev-Shwartz and Ben-David)](https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/index.html) — the author's official page, which links the free PDF; the most rigorous of the introductory texts
 

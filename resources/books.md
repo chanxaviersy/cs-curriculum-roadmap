@@ -105,7 +105,7 @@ More accessible, with Python labs. The right first book.
 The deeper one, and the reference for anything statistical.
 - Good at: the treatment of ensembles, kernels, and inference
 - Weak at: dense
-- [Free PDF](https://hastie.su.domains/ElemStatLearn/)
+- [Free PDF](https://hastie.su.domains/ElemStatLearn/download.html)
 
 **Deep Learning (Goodfellow, Bengio, Courville)**
 The canonical deep learning text. Free online.

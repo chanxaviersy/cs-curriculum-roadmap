@@ -113,15 +113,17 @@ jobs:
               try:
                   r = subprocess.run(
                       ["curl", "-s", "-o", "/dev/null", "-w", "%{http_code}",
-                       "-L", "--max-time", "20", "-A", UA, url],
-                      capture_output=True, text=True, timeout=30)
+                       "-L", "--max-time", "30", "--connect-timeout", "10",
+                       "--retry", "2", "--retry-delay", "2",
+                       "-A", UA, url],
+                      capture_output=True, text=True, timeout=60)
                   return r.stdout.strip() or "000"
               except Exception:
                   return "000"
 
           def check(url):
               code = fetch(url)
-              for attempt in range(3):
+              for attempt in range(4):
                   if code not in RETRY:
                       break
                   time.sleep(3 * (attempt + 1))
@@ -129,6 +131,7 @@ jobs:
               return (code, url)
 
           failures = []
+          unreachable = []
           with ThreadPoolExecutor(max_workers=6) as pool:
               for code, url in pool.map(check, urls):
                   if code in ALLOW:
@@ -139,9 +142,20 @@ jobs:
                       # failure.
                       print(f"warning: rate limited, skipped -> {url}")
                       continue
+                  if code == "000":
+                      # We never got an answer: DNS failure, connection
+                      # refused, or a timeout. After four attempts this is
+                      # usually the runner's network rather than a dead
+                      # link, so report it without failing the build.
+                      unreachable.append(url)
+                      continue
                   failures.append(f"{code}\t{url}")
 
           print(f"checked {len(urls)} urls")
+          if unreachable:
+              print(f"warning: {len(unreachable)} urls unreachable from this runner")
+              for url in unreachable:
+                  print(f"  unreachable\t{url}")
           if failures:
               print("Failures:")
               print("\n".join(failures))

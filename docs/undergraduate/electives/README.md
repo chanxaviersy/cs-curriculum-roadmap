@@ -195,7 +195,7 @@ Interdisciplinary
 **Resources.**
 - [An Introduction to Statistical Learning](https://www.statlearning.com/) — the book, free PDF, with labs
 - [ISLR Python Lab](https://www.statlearning.com/resources/)
-- [The Elements of Statistical Learning](https://hastie.su.domains/ElemStatLearn/) — free PDF, the deeper version
+- [The Elements of Statistical Learning](https://hastie.su.domains/ElemStatLearn/download.html) — free PDF, the deeper version
 - [scikit-learn: Cross-validation guidance](https://scikit-learn.org/stable/modules/cross_validation.html)
 
 ## Computer Graphics
