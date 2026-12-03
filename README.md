@@ -1,0 +1,56 @@
+# Computer Science Curriculum Roadmap
+
+An open, self-study roadmap for a full Computer Science degree, built around the structure of The University of Hong Kong's BEng in Computer Science and MSc in Computer Science.
+
+HKU is used as the reference institution because it runs the common English-taught Hong Kong curriculum, but the course sequence here applies broadly to any comparable programme. Every course page lists what the course is actually about, what you should be able to do afterwards, and open resources you can learn from. No HKU course code, lecture note, exam paper, or any other copyrighted material is reproduced here.
+
+> **Note on scope.** This is a roadmap, not a textbook. Each page points to freely available lecture notes, open courseware, and papers. You are expected to do the reading and the exercises yourself.
+
+## Structure
+
+```text
+Undergraduate (BEng in Computer Science)
+├── Engineering Foundations   programming, maths, electronics
+├── Core Courses              the compulsory 9
+├── Electives                 pick 6 across 5 areas
+└── Capstone                  final year project + internship
+
+Postgraduate (MSc in Computer Science)
+├── Core                       ML, NLP, LLM, security, systems
+├── Streams                    AI & Decentralized / Cyber Security / Financial Computing / Multimedia
+└── Capstone                  12-credit project or practicum
+```
+
+## Where to start
+
+| If you are | Start at |
+| --- | --- |
+| New to programming | [Engineering Foundations](docs/undergraduate/engineering-foundations/) |
+| Comfortable in Python, want the core | [Core Courses](docs/undergraduate/core-courses/) |
+| Want a survey of the field | [Electives](docs/undergraduate/electives/) |
+| Targeting LLM / agent work | [Postgraduate AI & ML](docs/postgraduate/ai-ml/) |
+| Targeting security work | [Postgraduate Security](docs/postgraduate/security/) |
+
+## Suggested project milestones
+
+Each course page links to a hands-on exercise. Three of them are designed to be portfolio pieces:
+
+- **CampusMart** — full-stack marketplace, demonstrates web engineering end to end
+- **PayGuard** — real-time fraud detection, demonstrates applied ML with streaming data
+- **DocQA** — retrieval-augmented question answering, demonstrates modern NLP architecture
+
+See [docs/projects/](docs/projects/) for the full briefs.
+
+## Resources
+
+- [Books](resources/books.md) — the standard references, with why each one matters
+- [Tools](resources/tools.md) — the software stack these courses assume
+- [Open courses](resources/courses.md) — full syllabi, notes, and assignments from top universities
+
+## Contributing
+
+Corrections and additions welcome. Please open an issue or a pull request. If you are adding course material, link to the source rather than copying it.
+
+## License
+
+Released under the [MIT License](LICENSE). Linked external resources remain under their own terms and copyright.

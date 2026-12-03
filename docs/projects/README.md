@@ -1,0 +1,156 @@
+# Projects
+
+Three portfolio projects, each designed to demonstrate a different part of the curriculum. Build them in order: the first teaches web engineering, the second applied ML with streaming data, the third modern NLP architecture.
+
+A project is finished when someone else can clone it, run it, and understand what it does from the README alone.
+
+---
+
+## CampusMart
+
+**Area.** Full-stack web engineering, databases, software engineering
+**Courses it exercises.** Databases, Software Engineering, Modern Technologies on the Web, Mobile Application Design
+**Difficulty.** Intermediate
+**Time.** 8-12 weeks
+
+### Brief
+
+A campus marketplace where students list and buy second-hand goods. The point is not the marketplace concept; it is building a real application end to end, with the parts that make an application real: a schema you designed, an API with a contract, authentication, tests, and a deployment.
+
+### Requirements
+
+**Data model.** Users, listings, categories, orders, messages, and reviews, with a schema you design and normalise. Include at least one many-to-many relationship that needs a join table, and justify your index choices.
+
+**API.** A REST or GraphQL API with a documented schema. Consistent error handling, pagination on every collection endpoint, and versioning strategy.
+
+**Authentication.** Session-based or token-based login and registration, with password hashing done correctly. Role handling for buyer, seller, and admin.
+
+**Interface.** A web interface that works on mobile, with server-side rendering or a small client-side app. Include search with filters, listing detail pages, and a checkout flow.
+
+**Concurrency and correctness.** Handle at least two of: concurrent buyers on one listing, duplicate form submission, out-of-stock items, or idempotent payment callbacks.
+
+**Engineering.** Automated tests covering the data model and the core API paths. Continuous integration on every push. A seed script for local development.
+
+**Deployment.** A working deployed instance, or at minimum a documented one-command local run using containers.
+
+### Milestones
+
+| Milestone | Deliverable |
+| --- | --- |
+| 1 | Schema design, ER diagram, and a written justification of index and normalisation choices |
+| 2 | Working API with migrations and seed data |
+| 3 | Authentication and authorisation |
+| 4 | Frontend with search and checkout |
+| 5 | Tests and CI passing |
+| 6 | Deployed, with monitoring and error reporting |
+
+### Evaluation
+
+The project is judged on whether it works, whether the code is readable, and whether you can defend your design. Prepare to answer: why this schema, why these indexes, how would this scale, what breaks first under load, and what did you cut and why.
+
+### Extensions
+
+- Full-text search with ranking
+- Image upload with resizing and CDN delivery
+- Real-time messaging with WebSockets
+- Recommendations based on browsing behaviour
+- A mobile client
+
+---
+
+## PayGuard
+
+**Area.** Applied machine learning, streaming systems, anomaly detection
+**Courses it exercises.** Machine Learning, Cybersecurity, Distributed and Parallel Computing, Statistical Learning
+**Difficulty.** Intermediate to advanced
+**Time.** 10-14 weeks
+
+### Brief
+
+Real-time detection of fraudulent payment transactions. The point is the modelling discipline: a defensible baseline, honest evaluation, and attention to the operational reality that a fraud model runs at millisecond latency with a class imbalance of one fraud per thousand transactions.
+
+### Requirements
+
+**Data.** Either a public transaction dataset or a synthetic generator you build that produces realistic class imbalance, temporal drift, and correlated features. Document which you chose and why.
+
+**Baseline first.** A rule-based system (velocity checks, amount thresholds, geographic anomalies). This is your control. Any model that cannot beat it is not worth shipping.
+
+**Model.** At least two learned models. Gradient boosting is the sensible default for tabular transactional data; a sequence model over recent transaction history is the interesting second option. Include proper handling of class imbalance: resampling, class weights, or threshold tuning.
+
+**Streaming.** Inference on a stream rather than batch scoring. A Kafka consumer or equivalent, with feature computation that respects time order.
+
+**Evaluation.** Precision-recall curve rather than accuracy, given the imbalance. Report at the operating threshold you would actually deploy at, and state the cost trade-off you are making between false positives and false negatives. Include per-segment performance, because aggregate metrics hide problems.
+
+**Operations.** Model versioning, a way to roll back, and monitoring for input drift.
+
+### Milestones
+
+| Milestone | Deliverable |
+| --- | --- |
+| 1 | Data pipeline and an exploratory analysis of the class distribution |
+| 2 | Rule-based baseline with measured precision and recall |
+| 3 | Trained model beating the baseline on a fixed, honest split |
+| 4 | Streaming inference service |
+| 5 | Dashboard and drift monitoring |
+| 6 | Deployment with a rollback path |
+
+### Evaluation
+
+Report: precision-recall curve, the chosen operating point, the cost of the confusion matrix in business terms, per-segment breakdowns, and the drift monitoring in place. An honest "this model does not beat the rule-based baseline on segment X" is worth more than a tuned aggregate number.
+
+### Extensions
+
+- Online learning as new transactions arrive
+- Graph-based detection of fraud rings via shared entities
+- Explainability for flagged transactions
+- Adversarial evaluation of the model's robustness
+
+---
+
+## DocQA
+
+**Area.** Natural language processing, retrieval, modern language models
+**Courses it exercises.** Machine Learning, Artificial Intelligence, Computer Vision, Statistical Learning
+**Difficulty.** Advanced
+**Time.** 12-16 weeks
+
+### Brief
+
+Question answering over a document collection using retrieval-augmented generation. The point is modern NLP architecture: you build the full pipeline, not just a prompt, and you measure whether retrieval or generation is the bottleneck.
+
+### Requirements
+
+**Corpus.** A document collection with questions that genuinely require reading across documents, so that pure generation cannot answer them. Wikipedia, legal text, or a technical documentation set all work.
+
+**Retrieval.** Two retrieval systems compared head to head: a lexical baseline (BM25 or TF-IDF) and a dense retriever with embeddings. Report the retrieval recall at k for each.
+
+**Generation.** A small open-weight language model, fine-tuned with LoRA or served with careful prompting. Choose the generation architecture deliberately and justify the tradeoff between model size and latency.
+
+**Evaluation.** Answer correctness scored by a rubric you define, plus retrieval recall reported separately. Include an ablation showing what happens when the retriever is replaced by a weaker one, and when the retriever is removed entirely. The second ablation is the interesting one: it quantifies what retrieval is actually contributing.
+
+**Interface.** A working application where you can ask a question, see the retrieved passages, and see the generated answer with citations back to source documents.
+
+**Engineering.** Reproducible training and evaluation, a pinned environment, and a documented data pipeline.
+
+### Milestones
+
+| Milestone | Deliverable |
+| --- | --- |
+| 1 | Corpus and question set, with a data card |
+| 2 | Lexical retrieval baseline with measured recall |
+| 3 | Dense retrieval and a head-to-head comparison |
+| 4 | Generation pipeline and an end-to-end application |
+| 5 | Evaluation harness with ablations |
+| 6 | Documentation and a short write-up |
+
+### Evaluation
+
+Report retrieval recall at k, answer correctness with the rubric, and the ablation table. State clearly what the system cannot do and where it fails. Most systems in this space fail on questions requiring arithmetic over retrieved facts, or on questions whose answer spans many documents; find out which case applies to yours and say so.
+
+### Extensions
+
+- Hybrid retrieval combining lexical and dense scores
+- Query rewriting and decomposition for multi-hop questions
+- Citation verification, checking that the answer is actually supported by the cited passage
+- A fine-tuning round with human feedback
+- Hybrid retrieval evaluation on a multilingual corpus
