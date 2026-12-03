@@ -98,11 +98,12 @@ jobs:
                 "(KHTML, like Gecko) Chrome/120 Safari/537.36")
 
           # Statuses that do not mean "the link is dead".
+          #   200 - the page loaded, which is the case we want
           #   403 - the server rejects automated clients but serves the page
           #          in a browser (O'Reilly, ACM, Cambridge, Wiley, and others)
           #   202 - accepted, still processing
           #   301/302 - redirect, resolved by curl -L
-          ALLOW = ("403", "202", "301", "302")
+          ALLOW = ("200", "403", "202", "301", "302")
 
           # Statuses worth retrying. A single failure is usually a transient
           # network blip or the host rate-limiting a shared CI address.
