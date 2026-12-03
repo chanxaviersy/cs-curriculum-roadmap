@@ -1,10 +1,16 @@
 # Projects
 
-Three portfolio projects, each designed to demonstrate a different part of the curriculum. Build them in order: the first teaches web engineering, the second applied ML with streaming data, the third modern NLP architecture.
+Six portfolio projects, three for the undergraduate sequence and three for the postgraduate sequence. Each demonstrates a different part of the curriculum.
+
+**Undergraduate.** Build in order: the first teaches web engineering, the second applied ML with streaming data, the third modern NLP architecture.
+
+**Postgraduate.** These are larger in scope and assume the undergraduate skills. RegulaRAG extends the DocQA pattern into production LLM engineering, AgentShield is an offensive-defensive security project, and MarketAgent is the capstone-style project for the financial computing stream.
 
 A project is finished when someone else can clone it, run it, and understand what it does from the README alone.
 
 ---
+
+# Undergraduate Projects
 
 ## CampusMart
 
@@ -154,3 +160,168 @@ Report retrieval recall at k, answer correctness with the rubric, and the ablati
 - Citation verification, checking that the answer is actually supported by the cited passage
 - A fine-tuning round with human feedback
 - Hybrid retrieval evaluation on a multilingual corpus
+
+---
+
+# Postgraduate Projects
+
+These assume the undergraduate foundation. Each is scoped to be a genuine capstone project: a question, a defensible evaluation plan, and a result you can defend in a viva.
+
+---
+
+## RegulaRAG
+
+**Area.** Large language models, retrieval, production AI engineering
+**Courses it exercises.** Large Language Models, Natural Language Processing, Advanced Database Systems, Security and Privacy in AI Systems
+**Stream.** AI & Decentralized Technologies
+**Difficulty.** Advanced
+**Time.** 12-16 weeks
+
+### Brief
+
+Retrieval-augmented question answering over a corpus of financial regulations. This is the production version of DocQA: the retrieval problem stays, but the engineering burden shifts from "does it work" to "would you deploy this to answer real compliance questions".
+
+Regulatory text is a deliberately hard corpus. Definitions are scattered across documents, obligations are conditional, and a wrong answer carries real consequences. That makes it a good test of whether your system is merely fluent or actually correct.
+
+### Requirements
+
+**Corpus.** A real regulatory corpus: HKMA circulars, SFC guidelines, or Basel and IFRS standards. Include the version history, since regulations get amended and that is where most RAG systems quietly break.
+
+**Retrieval.** Lexical and dense retrievers compared head to head, plus a hybrid combination. Financial language is full of acronyms and defined terms, so evaluate how each handles a query that uses the acronym versus the full defined term. Report recall at k.
+
+**Generation.** An open-weight instruction model served locally. Since you are choosing between prompt engineering, fine-tuning, and retrieval, justify the choice and measure the cost of each.
+
+**Groundedness.** A citation for every claim, plus a verifier that checks each claim against its cited passage and flags unsupported statements. This is the part that makes the system trustworthy, and it is what separates this from DocQA.
+
+**Evaluation.** Answer correctness against a rubric written by someone who understands the domain, reported separately from citation correctness. Include the ablation set from DocQA: replace the retriever with a weaker one, and remove it entirely.
+
+**Compliance.** Redaction of anything commercially sensitive. Log every query and citation, because a compliance system must be auditable.
+
+### Milestones
+
+| Milestone | Deliverable |
+| --- | --- |
+| 1 | Corpus, version history, and a question set with a data card |
+| 2 | Lexical retrieval baseline with recall measured on defined-term queries |
+| 3 | Dense retrieval and hybrid combination, with a head-to-head comparison |
+| 4 | Generation pipeline with citation enforcement |
+| 5 | Groundedness verifier and the full ablation table |
+| 6 | Evaluation report and a short write-up |
+
+### Evaluation
+
+Report: retrieval recall at k broken down by query type, answer correctness against the rubric, citation precision and recall, and the ablation table. The finding that matters most is the grounding failure rate, and specifically whether it correlates with question difficulty. If the system is confidently wrong on conditional obligations, say so plainly, because that is exactly the failure mode a compliance reviewer needs to know about.
+
+### Extensions
+
+- Temporal retrieval, restricting results to regulations in force on a given date
+- Multi-hop questions spanning a definition and the clause that uses it
+- A change-detection pipeline that flags amendments affecting existing answers
+- Structured output: extract obligations as machine-readable rules
+- Red-teaming with adversarial question phrasings
+
+---
+
+## AgentShield
+
+**Area.** AI security, red teaming, agentic systems
+**Courses it exercises.** Security and Privacy in AI Systems, Introduction to Cyber Security, Information Security: Attacks and Defense, Large Language Models
+**Stream.** Cyber Security
+**Difficulty.** Advanced
+**Time.** 10-14 weeks
+
+### Brief
+
+A red-teaming and defence project on tool-using LLM agents. You build an agent with an actual tool-calling loop, attack it, and then defend it, measuring before and after.
+
+This is the security course's central question applied to the newest attack surface. The interesting part is not that prompt injection works; it is that the published defences mostly do not hold, and establishing why requires building both sides.
+
+### Requirements
+
+**The agent.** An agent with a real tool-calling loop: at least one read tool, one write tool, and one external-content tool. The external content tool is essential, because indirect injection through tool output is the realistic threat, not a user typing "ignore your instructions".
+
+**Attack taxonomy.** Implement and measure a structured set of attacks: direct injection, indirect injection through retrieved or fetched content, instruction smuggling in tool output, and attacks exploiting the tool protocol itself. Measure the success rate of each.
+
+**Defences.** Implement and compare multiple defences rather than one. Options include instruction hierarchy, input sanitisation, output validation, capability restriction, and requiring human confirmation for destructive actions. Report which ones work against which attack class, because there is no single defence that covers everything.
+
+**The hard case.** The one that matters: an attack where a legitimate instruction and an injected one are interleaved in the same tool output. Many defences that filter on patterns or rely on the model noticing the injection fail here. Show what happens.
+
+**Evaluation.** A benchmark of your attacks with reproducible scripts. Measure attack success rate, and for the false-positive side, how often a benign task with similar content triggers a defence. A defence that blocks everything scores zero on utility.
+
+**Responsible disclosure.** If you find a vulnerability in a real product, do not exploit it. Write it up for the maintainer instead.
+
+### Milestones
+
+| Milestone | Deliverable |
+| --- | --- |
+| 1 | Agent implementation with a tool-calling loop and a logging framework |
+| 2 | Attack suite with reproducible scripts |
+| 3 | Baseline measurements across attack classes |
+| 4 | Defence implementations |
+| 5 | Before-and-after evaluation with a utility cost measurement |
+| 6 | Report including the failure cases you could not fix |
+
+### Evaluation
+
+Report: attack success rate per attack class before and after each defence, benign task success rate as the utility measure, and the combined defence configuration. Be honest about what remains broken. The most valuable result in this project is a well-characterised residual vulnerability, not a claim that the problem is solved.
+
+### Extensions
+
+- Automated red-teaming with an adversarial model generating new attacks
+- A formal threat model document following the STRIDE or PASTA format
+- Evaluation with a tool-calling protocol other than the one you built against
+- Multimodal injection: the same attack through an image or audio channel
+- A detection model that flags suspicious tool calls before they execute
+
+---
+
+## MarketAgent
+
+**Area.** Financial computing, multimodal learning, agentic systems
+**Courses it exercises.** Machine Learning in Trading and Finance, Financial Analytics and Algorithmic Trading, Image Processing and Computer Vision, Large Language Models
+**Stream.** Financial Computing
+**Difficulty.** Advanced
+**Time.** 14-18 weeks
+
+### Brief
+
+A multimodal agent that produces event-driven trading briefs from news, filings, and price data. This is the capstone project for the financial computing stream, and it is deliberately the hardest of the six, because it combines three areas that are usually taught separately.
+
+The output is a written brief, not a trade. That framing matters: the interesting engineering is in grounding, attribution, and evaluation under genuine uncertainty, not in pretending the agent has a trading edge.
+
+### Requirements
+
+**Data.** Price data plus a text corpus of news and filings, with timestamps aligned. Handle the alignment carefully: publication time versus ingestion time is where most event-driven systems leak future information.
+
+**Pipeline.** A retrieval or filtering stage that selects relevant events, a multimodal analysis stage that reads charts and documents alongside the text, and a generation stage producing the brief with attribution to specific sources.
+
+**No leakage.** A timestamped information state, so a brief generated at time T only uses data available at T. This is the single most common and most damaging mistake in this kind of project, and it deserves its own test suite.
+
+**Baseline.** A simple rule-based brief generator. If the learned pipeline cannot beat it on human evaluation, that is a legitimate and interesting result.
+
+**Evaluation.** Human evaluation of the briefs against a rubric, since there is no automatic metric for brief quality. Combine that with automatic metrics on the intermediate stages: event selection precision and recall, and factual consistency between the brief and its sources. Then relate brief quality to a downstream financial outcome, carefully, with the caveat that correlation is not causation.
+
+**Risk disclosure.** Include what the system cannot know, and how confident it is. Any brief that will be read by someone making a decision needs calibrated uncertainty.
+
+### Milestones
+
+| Milestone | Deliverable |
+| --- | --- |
+| 1 | Data pipeline with timestamped information state and a leakage test suite |
+| 2 | Rule-based baseline and an evaluation rubric |
+| 3 | Event selection stage with measured precision and recall |
+| 4 | Multimodal analysis and generation pipeline |
+| 5 | Human evaluation with at least three raters and inter-rater agreement |
+| 6 | Final report with the downstream analysis and its caveats |
+
+### Evaluation
+
+Report: event selection precision and recall, human evaluation scores against the rubric with inter-rater agreement, factual consistency rates, and the downstream analysis with its caveats stated plainly. Include the baseline comparison, whatever it shows. And state the leakage test results explicitly, because a reader needs to know whether the evaluation was even possible.
+
+### Extensions
+
+- Backtesting the briefs against a real strategy, with careful attention to latency
+- Explainability for each event, showing which data drove the conclusion
+- Calibration analysis: are stated confidences meaningful
+- Extending to filings only, to separate the signal from news noise
+- A version that flags when the agent is operating outside its validated domain

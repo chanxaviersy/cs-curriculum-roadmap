@@ -109,6 +109,8 @@ Specialised      Quantum Computing and AI
 
 ## Natural Language Processing
 
+**Portfolio project.** [RegulaRAG](../../projects/README.md) builds on this material.
+
 **What it is.** How text became a modality that transformers could consume. The course where word embeddings, attention, and pretraining meet.
 
 **What you should be able to do afterwards.**
@@ -141,6 +143,8 @@ Specialised      Quantum Computing and AI
 - [Datasets](https://huggingface.co/datasets) and [Models](https://huggingface.co/models)
 
 ## Large Language Models
+
+**Portfolio project.** [RegulaRAG](../../projects/README.md) and [MarketAgent](../../projects/README.md) build on this material.
 
 **What it is.** The course dedicated to the model class that reshaped the field in 2022-2026. Where NLP covers the pipeline, this covers the specific mechanics and evaluation of large pretrained models.
 
@@ -270,6 +274,8 @@ Specialised      Quantum Computing and AI
 - [Bioconductor](https://bioconductor.org/)
 
 ## Security and Privacy in AI Systems
+
+**Portfolio project.** [AgentShield](../../projects/README.md) builds on this material.
 
 **What it is.** How AI systems break, and how to defend them. This course exists because the 2024-2026 deployment of LLM agents turned AI-specific attack surface into a distinct discipline.
 

@@ -14,6 +14,8 @@ Research           Topic in Information Security
 
 ## Introduction to Cyber Security
 
+**Portfolio project.** [AgentShield](../../projects/README.md) builds on this material.
+
 **What it is.** The entry point to the area: the security mindset, the threat landscape, and the vocabulary used across the rest of the field.
 
 **What you should be able to do afterwards.**

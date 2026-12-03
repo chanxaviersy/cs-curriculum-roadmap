@@ -49,6 +49,8 @@ Research            Topic in Financial Computing
 
 ## Machine Learning in Trading and Finance
 
+**Portfolio project.** [MarketAgent](../../projects/README.md) builds on this material.
+
 **What it is.** Applying machine learning to financial problems, with the honest statistical framing that this domain requires. Financial data is non-stationary, the signal-to-noise ratio is low, and backtest overfitting is the central hazard.
 
 **What you should be able to do afterwards.**

@@ -33,11 +33,19 @@ Postgraduate (MSc in Computer Science)
 
 ## Suggested project milestones
 
-Each course page links to a hands-on exercise. Three of them are designed to be portfolio pieces:
+Each course page links to a hands-on exercise. Six of them are designed to be portfolio pieces: three for the undergraduate sequence, three for the postgraduate sequence. Build the undergraduate ones first; they teach the fundamentals the later ones build on.
+
+**Undergraduate**
 
 - **CampusMart** — full-stack marketplace, demonstrates web engineering end to end
 - **PayGuard** — real-time fraud detection, demonstrates applied ML with streaming data
 - **DocQA** — retrieval-augmented question answering, demonstrates modern NLP architecture
+
+**Postgraduate**
+
+- **RegulaRAG** — retrieval-augmented QA over financial regulations, demonstrates production LLM pipeline design
+- **AgentShield** — prompt-injection defence for tool-using agents, demonstrates AI security engineering
+- **MarketAgent** — multimodal event-driven trading briefs, demonstrates the financial computing stream
 
 See [docs/projects/](docs/projects/) for the full briefs.
 
