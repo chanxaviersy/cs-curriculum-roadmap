@@ -70,7 +70,7 @@ Programming II ──> Software Engineering ────────────
 - [MIT 6.006 (Fall 2011) lecture notes by unit](https://courses.csail.mit.edu/6.006/spring11/notes.shtml) — different pacing, same content
 - [CLRS, 3rd edition](https://mitpress.mit.edu/9780262033848/introduction-to-algorithms/) — the reference book; buy it, do not read it cover to cover
 - [VisuAlgo](https://visualgo.net/en) — step-through animations for every data structure
-- [Big-O Cheat Sheet](https://www.bigocheatsheet.com/)
+- [Big-O Cheat Sheet](https://bigOCheatSheet.com/)
 
 ## Computer Organization
 
@@ -98,8 +98,7 @@ Programming II ──> Software Engineering ────────────
 
 **Resources.**
 - [MIT 6.004 Computation Structures](https://computationstructures.org/) — full lecture notes, worksheets, and 11 online labs including a complete RISC processor
-- [MIT 6.004 lecture notes PDF](https://computationstructures.org/lectures/lectures.pdf)
-- [MIT 6.004 (Spring 2009) OCW lecture notes](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2009/pages/lecture-notes/)
+- [MIT 6.004 (Spring 2009) OCW lecture notes](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2009/pages/lecture-notes/) — the same material, on OCW, with faster and more stable hosting
 - [riscv-isa.org](https://riscv.org/technical/specifications/) — RISC-V spec, well written
 - [nand2tetris](https://www.nand2tetris.org/) — the best project-based route through this material
 

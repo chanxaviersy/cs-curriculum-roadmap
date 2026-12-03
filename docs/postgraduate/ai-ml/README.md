@@ -46,7 +46,7 @@ Specialised      Quantum Computing and AI
 - [An Introduction to Statistical Learning](https://www.statlearning.com/) — free PDF
 - [The Elements of Statistical Learning](https://hastie.su.domains/ElemStatLearn/) — the deeper reference
 - [scikit-learn User Guide](https://scikit-learn.org/stable/user_guide.html)
-- [Understanding Machine Learning (Shalev-Shwartz and Ben-David)](https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/understanding-machine-learning-theory-algorithms.pdf) — free author-hosted PDF, the most rigorous of the introductory texts
+- [Understanding Machine Learning (Shalev-Shwartz and Ben-David)](https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/index.html) — the author's official page, which links the free PDF; the most rigorous of the introductory texts
 
 ## Data Mining
 

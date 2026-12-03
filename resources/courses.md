@@ -20,7 +20,7 @@ Proofs, combinatorics, graphs, and number theory. With exams and solutions.
 **MIT 6.004 Computation Structures**
 From transistors to a working processor. Lecture notes, worksheets, and eleven labs.
 [computationstructures.org](https://computationstructures.org/)
-[Full lecture notes PDF](https://computationstructures.org/lectures/lectures.pdf)
+[OCW lecture notes](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2009/pages/lecture-notes/)
 
 **MIT 6.1810 Operating System Engineering**
 The xv6 labs. Extend a real Unix-like kernel in C.
