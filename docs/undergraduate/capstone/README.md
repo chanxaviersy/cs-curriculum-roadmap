@@ -6,7 +6,7 @@ The final year of an undergraduate degree is spent on one large piece of origina
 
 **What it is.** A 12-credit project spanning two semesters, typically worth around 240 hours of work. It is assessed entirely by coursework, not by exam, and usually in three stages: a plan, a progress presentation with interim report, and a final presentation with written report and poster session.
 
-An extended variant exists that carries slightly more credit and expects a longer project with more depth.
+A longer variant runs over three semesters instead of two, starting in the second semester of the third year. It carries the same 12 credits but around 280 hours of work, and adds an initiation phase before the project proper: idea incubation, entrepreneurship workshops, and an approved project proposal. Individual students are assessed individually even on team projects.
 
 **What you should be able to do afterwards.**
 - Take a vague idea and turn it into a scoped, scheduled, defensible project
@@ -50,13 +50,16 @@ Good topics are: narrow enough to finish, in an area you have coursework behind,
 
 ## Internship
 
-**What it is.** A non-credit-bearing, usually full-time, work placement after the third year. It runs for one to three months over the summer, or a semester.
+**What it is.** A credit-bearing work placement, normally taken after the third year. It runs over the summer or across a semester, and the requirement is at least four weeks of full-time work plus a professionalism component.
+
+**What it counts toward the degree.** The internship is 6 credits of the 18-credit capstone experience, sitting alongside the 12-credit final year project. It is assessed as coursework, not by exam. A parallel research internship exists for students on the Undergraduate Research Fellowship Programme, and students who take it are not required to take the standard internship.
 
 **What you should be able to do afterwards.**
 - Work in a team codebase with review, CI, and deadlines
 - Apply your coursework to a production problem
 - Write a technical report that is actually read
 - Know how you perform under professional expectations
+- Reason about the social and professional obligations of computing: privacy, intellectual property, safety, and security
 
 **How to get the most out of it.**
 - Choose the role for what you will build, not the company name
@@ -76,7 +79,7 @@ Good topics are: narrow enough to finish, in an area you have coursework behind,
 - [Tech Interview Handbook](https://www.techinterviewhandbook.org/) — the best guide to the whole process
 - [Grind 101](https://www.techinterviewhandbook.org/) — for the preparation itself
 - [Engineering Internships at Google](https://careers.google.com/how-we-hire/engineering-internships/)
-- [Engineering Internships at Google](https://careers.google.com/how-we-hire/engineering-internships/)
+- [Tech Interview Handbook: Résumé](https://www.techinterviewhandbook.org/resume/) — what a strong CV looks like
 
 ---
 

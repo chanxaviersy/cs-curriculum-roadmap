@@ -63,6 +63,8 @@ Non-local applicants need to meet the university's English language requirement,
 
 ## Where to start
 
+The programme has four named streams plus the General stream. The pages below cover those four, plus one more that does not correspond to a named stream but is where the data and systems courses live.
+
 | Your background | Start with |
 | --- | --- |
 | Strong ML, want LLMs | [AI & ML](../ai-ml/) |
@@ -70,7 +72,9 @@ Non-local applicants need to meet the university's English language requirement,
 | Finance background, want quant | [Financial Computing and Web3](../fintech-web3/) |
 | Want to work with data at scale | [Data and Systems](../data-systems/) |
 | Want graphics or vision | [Multimedia](../multimedia/) |
-| Want the most flexibility | General stream, and read across all five |
+| Want the most flexibility | General stream, and read across all five areas |
+
+**A note on naming.** AI and Decentralized Technologies, Cyber Security, Financial Computing, and Multimedia Computing are the four named streams, and each one has its own stream-specific course list and capstone expectations. Data and Systems is not a named stream: it is a thematic grouping of courses you can take under any stream, including General. If you want a stream printed on your transcript, pick one of the four.
 
 ---
 

@@ -17,6 +17,7 @@ Media & Vision
 └── Game Design and Programming
 
 Systems & Languages
+├── Object-oriented Programming and Java
 ├── Computer Architecture
 ├── Compiling Techniques
 ├── Functional Programming
@@ -39,9 +40,38 @@ Interdisciplinary
 ├── Bioinformatics
 ├── Robotics
 ├── Scientific Computing
-├── Implementation, Testing and Maintenance
+├── Engineering Quality Software
 └── Software Quality and Project Management
 ```
+
+## Object-oriented Programming and Java
+
+**What it is.** The language-specific course. In most programmes it is taught in Java because Java forces you to think about types, references, and interface contracts that scripting languages hide.
+
+**What you should be able to do afterwards.**
+- Work fluently in a statically typed, garbage-collected language
+- Know when you are passing a reference and when you are copying
+- Design an interface and implement it more than once
+- Use collections and generics correctly
+
+**Core topics.**
+- Static typing, type inference, autoboxing
+- Value types vs reference types, aliasing
+- Interfaces, abstract classes, and the design intent of each
+- Generics and type erasure
+- The collections framework: `List`, `Map`, `Set`, and their contracts
+- Iterators, `Comparable` and `Comparator`
+- Exceptions, checked vs unchecked, and when to use each
+- I/O, streams, and `try`-with-resources
+- Basic testing with JUnit
+
+**Hands-on exercise.** Implement a complete, generic in-memory database with a `Map`-backed store, a `Query<T>` builder with a fluent interface, and pluggable serialisation. Then write a test suite covering the corner cases that generics usually break: `null` handling, raw types, and wildcards.
+
+**Resources.**
+- [Java Tutorials (Oracle)](https://docs.oracle.com/javase/tutorial/) — the official walkthrough
+- [Effective Java, 3rd edition](https://www.oreilly.com/library/view/effective-java-3rd-edition/9780134686097/) — read this twice
+- [Java Language Specification (JLS SE 21)](https://docs.oracle.com/javase/specs/jls/se21/html/)
+- [DEV Java articles](https://dev.to/tag/java) — practical recipes, community-written
 
 ## Machine Learning
 
@@ -346,7 +376,7 @@ Interdisciplinary
 
 **Resources.**
 - [Learn You a Haskell for Great Good](https://www.haskell.org/onlinereport/) — free online
-- [Programming in Haskell, 2nd edition](http://www.cs.nott.ac.uk/staff/joe/FP/FP.pdf) — free PDF
+- [Programming in Haskell, 2nd edition](https://people.cs.nott.ac.uk/pszgmh/pih.html) — author's page, with free slides, code, and videos
 - [MIT 6.001 Structure and Interpretation of Computer Programs](https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/) — the SICP course
 - [MIT 6.001 Structure and Interpretation of Computer Programs](https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/) — the Scheme course, with the full video lecture series
 - [Haskell.org Learn](https://wiki.haskell.org/Functional_programming)
@@ -773,9 +803,11 @@ Interdisciplinary
 - [Reproducible Research](https://www.scipy.org/)
 - [Netlib Repository](https://www.netlib.org/)
 
-## Implementation, Testing and Maintenance
+## Engineering Quality Software
 
-**What it is.** The practical engineering course: reading code, debugging efficiently, testing in practice, and keeping software alive.
+**What it is.** The practical engineering course: reading code, debugging efficiently, testing in practice, and keeping software alive. Earlier versions of the curriculum split this across two courses, on implementation and testing, and on quality and project management; they are now one course with both strands.
+
+**A note on naming.** The course was previously listed under separate titles for implementation, testing and maintenance, and for software quality and project management. If you are reading an older study plan or a programme handbook from an earlier year, those are the same material, and the older course codes still appear in student records.
 
 **What you should be able to do afterwards.**
 - Debug systematically rather than randomly
@@ -808,7 +840,7 @@ Interdisciplinary
 
 ## Software Quality and Project Management
 
-**What it is.** The organisational course: how software projects actually succeed and fail, and what your role in them means.
+**What it is.** The organisational course: how software projects actually succeed and fail, and what your role in them means. This is the second strand of the engineering quality software course, listed separately here because it is worth planning for on its own.
 
 **What you should be able to do afterwards.**
 - Plan a project with realistic estimates and a risk register

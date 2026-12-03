@@ -1,19 +1,41 @@
 # Core Courses
 
-Nine compulsory courses that every computer science graduate takes. They build in dependency order: data structures first, then machine organisation, then the systems layer, then algorithms and data, and software engineering last because it needs everything else.
+The compulsory core of a computer science degree, worth 54 credits. Every student takes all of it. It builds in dependency order: data structures first, then machine organisation, then the systems layer, then algorithms and data, and software engineering late because it needs everything else.
+
+The core is worth 54 credits: 24 credits of introductory courses and 30 credits of advanced ones. Courses are 6 credits each, so that is nine course slots, one of which has a choice.
+
+## The nine slots
+
+| Slot | Course | Note |
+| --- | --- | --- |
+| 1 | Introduction to Data Structures and Algorithms | |
+| 2 | Computer Organization | |
+| 3 | Discrete Mathematics | |
+| 4 | Probability and Statistics I | |
+| 5 | Principles of Operating Systems | |
+| 6 | Algorithm Design, or Algorithm Design and Analysis | Either version satisfies the requirement |
+| 7 | Introduction to Database Management Systems, **or** Computer and Communication Networks | One slot, two options. Taking both does not give you two core courses |
+| 8 | Software Engineering | |
+| 9 | Introduction to Machine Learning | |
+
+**On slot 7.** This is the part most people misread. Databases and Networks are alternatives, not a pair. You take one to satisfy the core. If you want the other, it becomes a disciplinary elective, and you cannot count it twice.
+
+**On Object-oriented Programming.** It is not core. It sits in the foundation year, before the core starts, and it appears on the [Electives](../electives/) page because it is genuinely useful.
 
 ## Dependency order
 
 ```text
 Programming I/II ──┐
-                   ├──> Data Structures & Algorithms ──> Design & Analysis of Algorithms
-Discrete Math ────┘                    │                              │
+                   ├──> Data Structures & Algorithms ──> Algorithm Design
+Discrete Math ─────┘                    │                              │
                                         │                              │
 Computer Organization ──> Operating Systems                         │
         │                                                              │
-        └──> Computer Organization ──> Computer & Communication Networks
-                   │
-        Discrete Math ──> Databases ─────────────────────────────────┤
+        └──> Computer & Communication Networks                         │
+                   │                                                      │
+        Discrete Math ──> Databases ────────────────────────────────────┤
+                   │                                                      │
+Probability & Statistics I ──> Introduction to Machine Learning ──────┤
                                                                      │
 Programming II ──> Software Engineering ─────────────────────────────┘
 ```
@@ -109,34 +131,37 @@ Programming II ──> Software Engineering ────────────
 - [Discrete Mathematics: An Open Introduction](https://discrete.openmathbooks.org/dmoi4.html) — free, genuinely good
 - [Mathematics for Computer Science (Lehman, Leighton, Meyer)](https://web.mit.edu/6.042/) — free PDF of the book
 
-## Object-oriented Programming and Java
+## Probability and Statistics I
 
-**What it is.** The language-specific course. In most programmes it is taught in Java because Java forces you to think about types, references, and interface contracts that scripting languages hide.
+**What it is.** The mathematics of uncertainty. It is the first course where a formula you have not seen before becomes a tool you reach for, and it is the foundation under every model you will fit later.
 
 **What you should be able to do afterwards.**
-- Work fluently in a statically typed, garbage-collected language
-- Know when you are passing a reference and when you are copying
-- Design an interface and implement it more than once
-- Use collections and generics correctly
+- Work with probability distributions and reason about expectation and variance
+- Read and use the central limit theorem instead of being surprised by it
+- State and interpret a confidence interval, and know what it does not say
+- Explain when a p-value is misleading and why model assumptions matter more than the test
+- Choose a summary statistic that does not hide the shape of the data
 
 **Core topics.**
-- Static typing, type inference, autoboxing
-- Value types vs reference types, aliasing
-- Interfaces, abstract classes, and the design intent of each
-- Generics and type erasure
-- The collections framework: `List`, `Map`, `Set`, and their contracts
-- Iterators, `Comparable` and `Comparator`
-- Exceptions, checked vs unchecked, and when to use each
-- I/O, streams, and `try`-with-resources
-- Basic testing with JUnit
+- Random variables, events, and the axioms of probability
+- Conditional probability and Bayes' rule
+- Discrete and continuous distributions: binomial, Poisson, normal, and their relatives
+- Joint distributions, covariance, and independence
+- Expectation, variance, and the law of large numbers
+- The central limit theorem and what it actually assumes
+- Sampling distributions, and why the sample mean is not the population mean
+- Estimation: point estimates, intervals, and the logic behind them
+- Hypothesis testing, and the assumptions each test quietly requires
+- Correlation versus causation, and the Simpson's paradox trap
+- The normal approximation and when it fails
 
-**Hands-on exercise.** Implement a complete, generic in-memory database with a `Map`-backed store, a `Query<T>` builder with a fluent interface, and pluggable serialisation. Then write a test suite covering the corner cases that generics usually break: `null` handling, raw types, and wildcards.
+**Hands-on exercise.** Use a real dataset and do the analysis properly rather than reaching for a library. Sample from it repeatedly to see the sampling distribution of your estimate in practice, then compute a confidence interval by hand and check it against the bootstrap. Then find a case where a p-value is small but the effect is trivial, and explain in writing why that happens and what you would report instead.
 
 **Resources.**
-- [Java Tutorials (Oracle)](https://docs.oracle.com/javase/tutorial/) — the official walkthrough
-- [Effective Java, 3rd edition](https://www.oreilly.com/library/view/effective-java-3rd-edition/9780134686097/) — read this twice
-- [Java Language Specification (JLS SE 21)](https://docs.oracle.com/javase/specs/jls/se21/html/)
-- [DEV Java articles](https://dev.to/tag/java) — practical recipes, community-written
+- [MIT 6.041 Probabilistic Systems Analysis and Applied Probability](https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/) — full notes, exams, and solutions
+- [MIT 18.05 Introduction to Probability and Statistics](https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/) — the gentler route, with good intuition-building material
+- [Seeing Theory](https://seeing-theory.brown.edu/) — interactive probability visualisations
+- [Introduction to Probability, 2nd edition (Bertsekas and Tsitsiklis)](https://www.mit.edu/~dimitrib/probbook.html) — free chapter, preface, and problem solutions
 
 ## Principles of Operating Systems
 
@@ -168,7 +193,7 @@ Programming II ──> Software Engineering ────────────
 - [The Little Book of Semaphores](https://mitpress.mit.edu/9780262546468/the-little-book-of-semaphores/) — free PDF
 - [xv6 book](https://pdos.csail.mit.edu/6.1810/2025/xv6/book-riscv-rev5.pdf)
 
-## Design and Analysis of Algorithms
+## Algorithm Design
 
 **What it is.** Proof technique and complexity analysis taken seriously. Where the first algorithms course taught you the toolbox, this one teaches you to decide which tool applies and to prove it works.
 
@@ -267,6 +292,41 @@ Programming II ──> Software Engineering ────────────
 - [Computer Networking: A Top-Down Approach](https://gaia.cs.umass.edu/kurose_ross/index.php) — free online version of the standard book
 - [MIT 6.1810 networking lecture](https://pdos.csail.mit.edu/6.1810/2026/schedule.html)
 - [Wireshark documentation](https://www.wireshark.org/docs/)
+
+## Introduction to Machine Learning
+
+**What it is.** The core course that connects the mathematics you have done so far to models that learn from data. It is a prerequisite for most of the AI electives and for any work in modern data science.
+
+**What you should be able to do afterwards.**
+- Distinguish a model that generalises from one that has memorised, and prove which you have
+- Set up a train/validation/test split correctly, including for time series
+- Fit and compare a baseline against a real model without fooling yourself
+- Diagnose the classic failure modes: overfitting, data leakage, class imbalance, and distribution shift
+- Know when not to use machine learning
+
+**Core topics.**
+- The supervised learning setup: hypothesis, loss, and generalisation
+- Empirical risk minimisation and the bias-variance tradeoff
+- Linear regression: least squares, regularisation, and interpretation
+- Logistic regression and classification under class imbalance
+- Gradient descent, and what the learning rate is actually doing
+- Decision trees, and why they overfit so readily
+- Ensembles: bagging, random forests, and boosting
+- K-nearest neighbours and the curse of dimensionality
+- Support vector machines and the kernel trick
+- Unsupervised learning: clustering, dimensionality reduction, and embeddings
+- Model evaluation: cross-validation, ROC and PR curves, and calibration
+- Overfitting, regularisation, and honest splits
+- The failure modes: leakage, imbalance, spurious correlation, and drift
+
+**Hands-on exercise.** Work through a classification problem with a fixed, honest split. Fit a trivial baseline first and record its score. Then fit a decision tree, a random forest, and gradient boosting, and compare them on held-out data. Introduce data leakage deliberately in a branch and show how much it inflates the score. Write the report as if a colleague had to decide whether to ship the model.
+
+**Resources.**
+- [MIT 6.390 Intro to Machine Learning](https://introml.mit.edu/fall26/info) — full notes, exercises, and labs, free
+- [Stanford CS229: Machine Learning](https://cs229.stanford.edu/main_notes.pdf) — the most complete free lecture notes
+- [An Introduction to Statistical Learning (with Python)](https://www.statlearning.com/) — free PDF, the best bridge from theory to practice
+- [scikit-learn user guide](https://scikit-learn.org/stable/user_guide.html) — the reference for implementation details
+- [Mathematics for Machine Learning](https://mml-book.github.io/) — free PDF, for the proofs you want
 
 ## Software Engineering
 

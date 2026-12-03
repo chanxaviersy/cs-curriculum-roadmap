@@ -2,6 +2,10 @@
 
 The maths and programming courses that the rest of the degree assumes. In most programmes these are split between an engineering faculty and a science faculty, but the content is stable everywhere.
 
+**How this maps onto a concrete programme.** These pages are organised by topic rather than by any one university's course codes, because the same material is usually taught under different names in different places. At HKU, for instance, the foundation year is a mix of computer science and mathematics courses: computing and data science in everyday life, computer programming, and programming technologies, alongside university mathematics, fundamental concepts of mathematics, and multivariable calculus and linear algebra. Mechanics and electronics belong to the wider engineering requirement rather than to computer science itself, but the rest of an engineering degree assumes them, so they are here too.
+
+The organising question for each page is not "what does course 2117 cover" but "what do I need to be able to do before the core courses start".
+
 ## Programming I
 
 **What it is.** Your first contact with writing programs that someone else will have to read. The emphasis is on syntax, control flow, functions, and the habit of decomposing a problem into smaller pieces.

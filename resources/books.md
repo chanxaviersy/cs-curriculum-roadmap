@@ -234,7 +234,7 @@ How browser security actually works, and how the boundaries keep failing.
 **Programming in Haskell (Hutton, Jones)
 **Free PDF. The cleaner academic treatment.
 - Good at: the structure and the exercises
-- [Free PDF](http://www.cs.nott.ac.uk/staff/joe/FP/FP.pdf)
+- [Author's page, with free slides, code, and videos](https://people.cs.nott.ac.uk/pszgmh/pih.html)
 
 ## Design and HCI
 
