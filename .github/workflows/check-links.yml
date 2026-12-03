@@ -14,7 +14,7 @@ jobs:
     name: Internal links and anchors
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: Validate relative links and heading anchors
         run: |
@@ -76,12 +76,12 @@ jobs:
     name: External links
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: Check external URLs
         run: |
           python3 - <<'PY'
-          import os, re, subprocess, sys
+          import os, re, subprocess, sys, time
           from concurrent.futures import ThreadPoolExecutor
 
           files = subprocess.run(
@@ -94,29 +94,43 @@ jobs:
                   urls.add(m.group(1).rstrip(".,;"))
           urls = sorted(urls)
 
-          # Hosts that reject automated clients but serve fine in a browser.
+          # Statuses that do not mean "the link is dead".
+          #   403 - server rejects automated clients but serves the page in a browser
+          #   429 - rate limited
+          #   301/302 - redirect, resolved by curl -L
+          #   000 - the request never completed; see the retry below
           ALLOW = ("403", "202", "301", "302")
+          UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
+                "(KHTML, like Gecko) Chrome/120 Safari/537.36")
 
-          def check(url):
+          def fetch(url):
               try:
                   r = subprocess.run(
                       ["curl", "-s", "-o", "/dev/null", "-w", "%{http_code}",
-                       "-L", "--max-time", "20",
-                       "-A", "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
-                             "(KHTML, like Gecko) Chrome/120 Safari/537.36", url],
+                       "-L", "--max-time", "20", "-A", UA, url],
                       capture_output=True, text=True, timeout=30)
-                  return (r.stdout.strip() or "000", url)
+                  return r.stdout.strip() or "000"
               except Exception:
-                  return ("ERR", url)
+                  return "000"
+
+          def check(url):
+              code = fetch(url)
+              # Retry once: a single failure is usually a transient network
+              # blip or the host rate-limiting us, not a dead link.
+              if code in ("000", "429", "500", "502", "503", "522", "524"):
+                  time.sleep(2)
+                  code = fetch(url)
+              return (code, url)
 
           failures = []
-          with ThreadPoolExecutor(max_workers=10) as pool:
+          with ThreadPoolExecutor(max_workers=8) as pool:
               for code, url in pool.map(check, urls):
                   if code not in ALLOW:
                       failures.append(f"{code}\t{url}")
 
           print(f"checked {len(urls)} urls")
           if failures:
+              print("Failures:")
               print("\n".join(failures))
               sys.exit(1)
           print("OK: no dead external links.")

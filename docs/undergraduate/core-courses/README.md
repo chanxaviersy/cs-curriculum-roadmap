@@ -136,7 +136,7 @@ Programming II ──> Software Engineering ────────────
 - [Java Tutorials (Oracle)](https://docs.oracle.com/javase/tutorial/) — the official walkthrough
 - [Effective Java, 3rd edition](https://www.oreilly.com/library/view/effective-java-3rd-edition/9780134686097/) — read this twice
 - [Java Language Specification (JLS SE 21)](https://docs.oracle.com/javase/specs/jls/se21/html/)
-- [Baeldung Java Guides](https://www.baeldung.com/java-*) — practical recipes
+- [Baeldung Java Guides](https://www.baeldung.com/java-tutorials/) — practical recipes
 
 ## Principles of Operating Systems
 
