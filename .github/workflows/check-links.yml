@@ -1,0 +1,123 @@
+name: Check links
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  internal-links:
+    name: Internal links and anchors
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate relative links and heading anchors
+        run: |
+          python3 - <<'PY'
+          import os, re, subprocess, sys
+
+          files = subprocess.run(
+              ["git", "ls-files", "*.md"],
+              capture_output=True, text=True, check=True).stdout.split()
+
+          def slug(text):
+              s = text.strip().lower()
+              s = re.sub(r"[^\w\s-]", "", s)
+              return re.sub(r"\s+", "-", s)
+
+          anchors = {}
+          for f in files:
+              heads = []
+              in_fence = False
+              for line in open(f, encoding="utf-8"):
+                  if line.startswith("```"):
+                      in_fence = not in_fence
+                      continue
+                  if in_fence:
+                      continue
+                  m = re.match(r"^(#{1,6})\s+(.*?)\s*$", line)
+                  if m:
+                      heads.append(slug(re.sub(r"[`*_]", "", m.group(2))))
+              anchors[f] = set(heads)
+
+          problems = []
+          for f in files:
+              base = os.path.dirname(f)
+              for m in re.finditer(r"\]\(([^)\s]+)\)", open(f, encoding="utf-8").read()):
+                  target = m.group(1)
+                  if target.startswith(("http", "mailto:")):
+                      continue
+                  path, _, frag = target.partition("#")
+                  if not path:
+                      resolved = f
+                  else:
+                      candidate = os.path.normpath(os.path.join(base, path))
+                      if os.path.isdir(candidate):
+                          candidate = os.path.join(candidate, "README.md")
+                      if not os.path.exists(candidate):
+                          problems.append(f"{f}: missing target -> {target}")
+                          continue
+                      resolved = candidate
+                  if frag and frag not in anchors.get(resolved, set()):
+                      problems.append(f"{f}: missing anchor -> {target}")
+
+          if problems:
+              print("\n".join(problems))
+              sys.exit(1)
+          print(f"OK: {len(files)} files, all relative links and anchors resolve.")
+          PY
+
+  external-links:
+    name: External links
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check external URLs
+        run: |
+          python3 - <<'PY'
+          import os, re, subprocess, sys
+          from concurrent.futures import ThreadPoolExecutor
+
+          files = subprocess.run(
+              ["git", "ls-files", "*.md"],
+              capture_output=True, text=True, check=True).stdout.split()
+          urls = set()
+          for f in files:
+              for m in re.finditer(r"\]\((https?://[^)\s]+)\)",
+                                  open(f, encoding="utf-8").read()):
+                  urls.add(m.group(1).rstrip(".,;"))
+          urls = sorted(urls)
+
+          # Hosts that reject automated clients but serve fine in a browser.
+          ALLOW = ("403", "202", "301", "302")
+
+          def check(url):
+              try:
+                  r = subprocess.run(
+                      ["curl", "-s", "-o", "/dev/null", "-w", "%{http_code}",
+                       "-L", "--max-time", "20",
+                       "-A", "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
+                             "(KHTML, like Gecko) Chrome/120 Safari/537.36", url],
+                      capture_output=True, text=True, timeout=30)
+                  return (r.stdout.strip() or "000", url)
+              except Exception:
+                  return ("ERR", url)
+
+          failures = []
+          with ThreadPoolExecutor(max_workers=10) as pool:
+              for code, url in pool.map(check, urls):
+                  if code not in ALLOW:
+                      failures.append(f"{code}\t{url}")
+
+          print(f"checked {len(urls)} urls")
+          if failures:
+              print("\n".join(failures))
+              sys.exit(1)
+          print("OK: no dead external links.")
+          PY

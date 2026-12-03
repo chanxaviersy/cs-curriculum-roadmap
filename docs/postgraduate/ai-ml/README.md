@@ -46,7 +46,7 @@ Specialised      Quantum Computing and AI
 - [An Introduction to Statistical Learning](https://www.statlearning.com/) — free PDF
 - [The Elements of Statistical Learning](https://hastie.su.domains/ElemStatLearn/) — the deeper reference
 - [scikit-learn User Guide](https://scikit-learn.org/stable/user_guide.html)
-- [Understanding Machine Learning](https://www.cambridge.org/core/books/understanding-machine-learning/understanding-machine-learning.pdf) — free PDF
+- [Understanding Machine Learning (Shalev-Shwartz and Ben-David)](https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/understanding-machine-learning-theory-algorithms.pdf) — free author-hosted PDF, the most rigorous of the introductory texts
 
 ## Data Mining
 
@@ -73,9 +73,9 @@ Specialised      Quantum Computing and AI
 **Hands-on exercise.** Build a streaming anomaly detector over a public data feed with concept drift, measuring how performance decays over time and what would be needed to retrain without downtime.
 
 **Resources.**
-- [CMU 15-445 Advanced Database Systems](https://15445.courses.cs.cmu.edu/adv/)
+- [CMU 15-445 Advanced Database Systems](https://www.cs.cmu.edu/~15721-f25/)
 - [Mining of Massive Datasets (Leskovec, Rajaraman, Ullman)](http://www.mmds.org/) — free PDF, the standard graduate text
-- [Spark Streaming docs](https://spark.apache.org/docs/latest/streaming-overview.html)
+- [Spark Streaming docs](https://spark.apache.org/docs/latest/streaming/)
 - [Apache Flink documentation](https://flink.apache.org/)
 
 ## Advanced Topics in Data Science
@@ -102,8 +102,8 @@ Specialised      Quantum Computing and AI
 **Hands-on exercise.** Take a business question, write it up as an analysis plan with success criteria before touching data, execute it, and present the findings in a format a decision maker can act on.
 
 **Resources.**
-- [Data Science at MIT](https://dsge.mit.edu/) — the practical data science courses
-- [Statistical Inference via Data Science](https://leanpub.com/statisticalinferenceviadatascience) — free PDF
+- [Data Science at MIT Learn](https://learn.mit.edu/c/topic/data-science) — the practical data science courses, several free
+- [Statistical Inference via Data Science](https://www.statlearning.com/) — free PDF
 - [Tidy Data (Wickham)](https://r4ds.had.co.nz/)
 - [Communicating Data Effectively](https://www.storytellingwithdata.com/)
 
@@ -212,8 +212,8 @@ Specialised      Quantum Computing and AI
 - Quantum advantage claims and how to evaluate them
 
 **Resources.**
-- [MIT 6.3700 Quantum Information Science I](https://ocw.mit.edu/courses/6-3700-quantum-information-science-i-spring-2024/)
-- [MIT 6.641 Quantum Computation](https://ocw.mit.edu/courses/6-641-electrical-engineering-and-computer-science-6-641-quantum-computation-fall-2018/)
+- [MIT 18.435J Quantum Computation](https://ocw.mit.edu/courses/18-435j-quantum-computation-fall-2003/) — the standard graduate treatment
+- [MIT 6.3700 Quantum Information Science I](https://ocw.mit.edu/courses/8-370x-quantum-information-science-i-spring-2018/) — the newer course, in its first offering
 - [Qiskit textbook](https://qiskit.qotlabs.org/learning/)
 - [PennyLane documentation](https://pennylane.ai/qml/) — the library most courses use
 
@@ -239,11 +239,11 @@ Specialised      Quantum Computing and AI
 - On-device privacy
 
 **Resources.**
-- [MIT 6.S965 TinyML and Efficient deep learning computing](https://github.com/mit-han-lab/tiny-ml)
+- [MIT 6.S965 TinyML and Efficient deep learning computing](https://hanlab.mit.edu/courses/2026-fall-65940)
 - [TensorFlow Lite for Microcontrollers](https://www.tensorflow.org/lite/microcontrollers)
 - [Edge Impulse docs](https://docs.edgeimpulse.com/docs)
 - [MLPerf Tiny benchmarks](https://mlcommons.org/benchmarks/inference-tiny/)
-- [Harvard TinyML](https://www.hop.harvard.edu/research/tinyml)
+- [Harvard TinyML](https://github.com/tinyMLx/courseware)
 
 ## Introduction to Bioinformatics
 
@@ -268,8 +268,8 @@ Specialised      Quantum Computing and AI
 
 **Resources.**
 - [Stanford CS262 Computational Biology](https://web.stanford.edu/class/cs262/)
-- [MIT 6.874 Computational Functional Genomics](https://ocw.mit.edu/courses/6-874-computational-functional-genomics-fall-2014/)
-- [Biopython Tutorial](https://biopython.org/docs/master/Tutorial/)
+- [MIT 7.90J Computational Functional Genomics](https://ocw.mit.edu/courses/7-90j-computational-functional-genomics-spring-2005/)
+- [Biopython Tutorial](https://biopython.org/docs/latest/Tutorial/)
 - [Rosalind](https://rosalind.info/)
 - [Bioconductor](https://bioconductor.org/)
 
@@ -339,3 +339,7 @@ Specialised      Quantum Computing and AI
 - [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)
 - [Creative Commons licensing](https://creativecommons.org/share-your-work/cclicenses/)
 - [Model Cards for Model Reporting](https://arxiv.org/abs/1810.03993)
+
+---
+
+**Continue reading.** [Structure and Streams](../structure/) · [Cyber Security](../security/) · [Projects](../../projects/)

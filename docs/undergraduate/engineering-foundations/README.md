@@ -50,7 +50,7 @@ The maths and programming courses that the rest of the degree assumes. In most p
 
 **Resources.**
 - [MIT 6.0002 Introduction to Computational Thinking and Data Science](https://ocw.mit.edu/courses/6-0002-introduction-to-computational-thinking-and-data-science-fall-2016/)
-- [Effective Java, 2nd edition](https://dev.to/author/effective-java-se) — the ideas transfer to any OO language; read the chapters on types, classes, and exceptions
+- [Effective Java, 2nd edition](https://www.oreilly.com/library/view/effective-java-2nd/9780134685991/) — the ideas transfer to any OO language; read the chapters on types, classes, and exceptions
 - [Java Language Specification (JLS)](https://docs.oracle.com/javase/specs/jls/se21/html/) — the authoritative answer when behaviour is unclear
 
 ## Calculus and Ordinary Differential Equations
@@ -105,7 +105,7 @@ The maths and programming courses that the rest of the degree assumes. In most p
 **Resources.**
 - [MIT 18.06SC Linear Algebra](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/)
 - [3Blue1Brown Essence of Linear Algebra](https://www.3blue1brown.com/topics/linear-algebra)
-- [MIT 18.05 Introduction to Probability and Statistics](https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2014/)
+- [MIT 18.05 Introduction to Probability and Statistics](https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/)
 - [Seeing Theory](https://seeing-theory.brown.edu/) — interactive probability intuition
 - [StatQuest](https://statquest.org/) — for when the statistics notation feels arbitrary
 
@@ -130,9 +130,9 @@ The maths and programming courses that the rest of the degree assumes. In most p
 **Hands-on exercise.** Write a 2D rigid-body physics simulator with gravity, restitution, and collision detection against static geometry. Use it to build a pinball table layout and reason about whether the ball can reach the flipper.
 
 **Resources.**
-- [MIT 8.01SC Physics I: Classical Mechanics](https://ocw.mit.edu/courses/8-01sc-physics-i-classical-mechanics-fall-2016/)
+- [MIT 8.01SC Physics I: Classical Mechanics](https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/)
 - [MIT 8.02 Physics II: Electricity and Magnetism](https://ocw.mit.edu/courses/8-02-physics-ii-electricity-and-magnetism-spring-2019/)
-- [Computational Physics](https://www.computationalphysics.info/) — free book, directly useful
+- [Computational Physics](https://github.com/CompPhysics/ComputationalPhysics) — free book, directly useful
 
 ## Electricity and Electronics
 
@@ -160,3 +160,7 @@ The maths and programming courses that the rest of the degree assumes. In most p
 - [MIT 6.002 Circuits and Electronics](https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/)
 - [All About Circuits](https://www.allaboutcircuits.com/textbook/) — free companion textbook
 - [Falstad Circuit Simulator](https://www.falstad.com/circuit/) — instant interactive sandbox
+
+---
+
+**Continue reading.** [Core Courses](../core-courses/) · [Electives](../electives/) · [Capstone and Internship](../capstone/)

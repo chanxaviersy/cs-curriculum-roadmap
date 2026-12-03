@@ -1,0 +1,75 @@
+name: Add course or resource
+description: Suggest a course page, textbook, tool, or open courseware to add
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This repository describes a self-study course sequence. A good addition says what a subject covers, what a reader should be able to do afterwards, and gives a hands-on exercise that produces something.
+
+  - type: input
+    id: area
+    attributes:
+      label: Which section does this belong in?
+      options:
+        - Undergraduate: Engineering Foundations
+        - Undergraduate: Core Courses
+        - Undergraduate: Electives
+        - Undergraduate: Capstone and Internship
+        - Postgraduate: Structure and Streams
+        - Postgraduate: AI and ML
+        - Postgraduate: Security
+        - Postgraduate: Financial Computing and Web3
+        - Postgraduate: Data and Systems
+        - Postgraduate: Multimedia
+        - Resources: Books
+        - Resources: Tools
+        - Resources: Open Courses
+        - Projects
+    validations:
+      required: true
+
+  - type: input
+    id: title
+    attributes:
+      label: Title
+      description: The course, book, or resource name
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What does it cover?
+      description: A short description of the content and the level it assumes
+    validations:
+      required: true
+
+  - type: textarea
+    id: exercise
+    attributes:
+      label: What should a reader build?
+      description: The hands-on exercise. It should produce something they can point at.
+    validations:
+      required: true
+
+  - type: input
+    id: link
+    attributes:
+      label: Link to the material
+      description: Must be freely accessible without a login
+      placeholder: https://ocw.mit.edu/courses/...
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: The material is freely available without a login or payment.
+          required: true
+        - label: The link resolves.
+          required: true
+        - label: This is not copyrighted lecture notes, slides, or exam material.
+          required: true

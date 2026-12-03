@@ -15,7 +15,7 @@ A project is finished when someone else can clone it, run it, and understand wha
 ## CampusMart
 
 **Area.** Full-stack web engineering, databases, software engineering
-**Courses it exercises.** Databases, Software Engineering, Modern Technologies on the Web, Mobile Application Design
+**Courses it exercises.** [Databases](../undergraduate/core-courses/#introduction-to-database-management-systems), [Software Engineering](../undergraduate/core-courses/#software-engineering), [Modern Technologies on the Web](../undergraduate/electives/#modern-technologies-on-the-web), [Mobile Application Design](../undergraduate/electives/#interactive-mobile-application-design)
 **Difficulty.** Intermediate
 **Time.** 8-12 weeks
 
@@ -67,7 +67,7 @@ The project is judged on whether it works, whether the code is readable, and whe
 ## PayGuard
 
 **Area.** Applied machine learning, streaming systems, anomaly detection
-**Courses it exercises.** Machine Learning, Cybersecurity, Distributed and Parallel Computing, Statistical Learning
+**Courses it exercises.** [Machine Learning](../undergraduate/electives/#machine-learning), [Cybersecurity](../undergraduate/electives/#cybersecurity), [Distributed and Parallel Computing](../undergraduate/electives/#distributed-and-parallel-computing), [Statistical Learning](../undergraduate/electives/#statistical-learning)
 **Difficulty.** Intermediate to advanced
 **Time.** 10-14 weeks
 
@@ -116,7 +116,7 @@ Report: precision-recall curve, the chosen operating point, the cost of the conf
 ## DocQA
 
 **Area.** Natural language processing, retrieval, modern language models
-**Courses it exercises.** Machine Learning, Artificial Intelligence, Computer Vision, Statistical Learning
+**Courses it exercises.** [Machine Learning](../undergraduate/electives/#machine-learning), [Artificial Intelligence](../undergraduate/electives/#artificial-intelligence), [AI Applications](../undergraduate/electives/#ai-applications), [Statistical Learning](../undergraduate/electives/#statistical-learning)
 **Difficulty.** Advanced
 **Time.** 12-16 weeks
 
@@ -172,7 +172,7 @@ These assume the undergraduate foundation. Each is scoped to be a genuine capsto
 ## RegulaRAG
 
 **Area.** Large language models, retrieval, production AI engineering
-**Courses it exercises.** Large Language Models, Natural Language Processing, Advanced Database Systems, Security and Privacy in AI Systems
+**Courses it exercises.** [Large Language Models](../postgraduate/ai-ml/#large-language-models), [Natural Language Processing](../postgraduate/ai-ml/#natural-language-processing), [Advanced Database Systems](../postgraduate/data-systems/#advanced-database-systems), [Security and Privacy in AI Systems](../postgraduate/ai-ml/#security-and-privacy-in-ai-systems)
 **Stream.** AI & Decentralized Technologies
 **Difficulty.** Advanced
 **Time.** 12-16 weeks
@@ -225,7 +225,7 @@ Report: retrieval recall at k broken down by query type, answer correctness agai
 ## AgentShield
 
 **Area.** AI security, red teaming, agentic systems
-**Courses it exercises.** Security and Privacy in AI Systems, Introduction to Cyber Security, Information Security: Attacks and Defense, Large Language Models
+**Courses it exercises.** [Security and Privacy in AI Systems](../postgraduate/ai-ml/#security-and-privacy-in-ai-systems), [Introduction to Cyber Security](../postgraduate/security/#introduction-to-cyber-security), [Attacks and Defense](../postgraduate/security/#information-security-attacks-and-defense), [Large Language Models](../postgraduate/ai-ml/#large-language-models)
 **Stream.** Cyber Security
 **Difficulty.** Advanced
 **Time.** 10-14 weeks
@@ -278,7 +278,7 @@ Report: attack success rate per attack class before and after each defence, beni
 ## MarketAgent
 
 **Area.** Financial computing, multimodal learning, agentic systems
-**Courses it exercises.** Machine Learning in Trading and Finance, Financial Analytics and Algorithmic Trading, Image Processing and Computer Vision, Large Language Models
+**Courses it exercises.** [Machine Learning in Trading and Finance](../postgraduate/fintech-web3/#machine-learning-in-trading-and-finance), [Financial Analytics and Algorithmic Trading](../postgraduate/fintech-web3/#financial-analytics-and-algorithmic-trading), [Image Processing and Computer Vision](../postgraduate/multimedia/#image-processing-and-computer-vision), [Large Language Models](../postgraduate/ai-ml/#large-language-models)
 **Stream.** Financial Computing
 **Difficulty.** Advanced
 **Time.** 14-18 weeks
@@ -325,3 +325,7 @@ Report: event selection precision and recall, human evaluation scores against th
 - Calibration analysis: are stated confidences meaningful
 - Extending to filings only, to separate the signal from news noise
 - A version that flags when the agent is operating outside its validated domain
+
+---
+
+**Continue reading.** [Undergraduate Core Courses](../undergraduate/core-courses/) · [Undergraduate Electives](../undergraduate/electives/) · [Capstone and Internship](../undergraduate/capstone/) · [MSc Structure and Streams](../postgraduate/structure/)

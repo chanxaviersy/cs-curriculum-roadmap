@@ -12,7 +12,7 @@ HKU is used as the reference institution because it runs the common English-taug
 Undergraduate (BEng in Computer Science)
 ├── Engineering Foundations   programming, maths, electronics
 ├── Core Courses              the compulsory 9
-├── Electives                 pick 6 across 5 areas
+├── Electives                 pick 6 across 6 areas
 └── Capstone                  final year project + internship
 
 Postgraduate (MSc in Computer Science)
@@ -28,8 +28,22 @@ Postgraduate (MSc in Computer Science)
 | New to programming | [Engineering Foundations](docs/undergraduate/engineering-foundations/) |
 | Comfortable in Python, want the core | [Core Courses](docs/undergraduate/core-courses/) |
 | Want a survey of the field | [Electives](docs/undergraduate/electives/) |
+| Planning a final-year project | [Capstone and Internship](docs/undergraduate/capstone/) |
 | Targeting LLM / agent work | [Postgraduate AI & ML](docs/postgraduate/ai-ml/) |
 | Targeting security work | [Postgraduate Security](docs/postgraduate/security/) |
+| Targeting quant or fintech | [Postgraduate Financial Computing and Web3](docs/postgraduate/fintech-web3/) |
+| Targeting data infrastructure | [Postgraduate Data and Systems](docs/postgraduate/data-systems/) |
+| Targeting vision or graphics | [Postgraduate Multimedia](docs/postgraduate/multimedia/) |
+| Deciding which stream to take | [MSc Structure and Streams](docs/postgraduate/structure/) |
+
+## All pages
+
+| Section | Page |
+| --- | --- |
+| Undergraduate | [Engineering Foundations](docs/undergraduate/engineering-foundations/) · [Core Courses](docs/undergraduate/core-courses/) · [Electives](docs/undergraduate/electives/) · [Capstone and Internship](docs/undergraduate/capstone/) |
+| Postgraduate | [Structure and Streams](docs/postgraduate/structure/) · [AI and ML](docs/postgraduate/ai-ml/) · [Security](docs/postgraduate/security/) · [Financial Computing and Web3](docs/postgraduate/fintech-web3/) · [Data and Systems](docs/postgraduate/data-systems/) · [Multimedia](docs/postgraduate/multimedia/) |
+| Projects | [Six portfolio projects](docs/projects/) |
+| Resources | [Books](resources/books.md) · [Tools](resources/tools.md) · [Open courses](resources/courses.md) · [Contributing](CONTRIBUTING.md) |
 
 ## Suggested project milestones
 
@@ -57,7 +71,7 @@ See [docs/projects/](docs/projects/) for the full briefs.
 
 ## Contributing
 
-Corrections and additions welcome. Please open an issue or a pull request. If you are adding course material, link to the source rather than copying it.
+Corrections and additions welcome. Please open an issue or a pull request. If you are adding course material, link to the source rather than copying it. See [CONTRIBUTING.md](CONTRIBUTING.md) for the guidelines on what belongs in a course page and how to check links.
 
 ## License
 

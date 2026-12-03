@@ -45,6 +45,8 @@ Interdisciplinary
 
 ## Machine Learning
 
+**Portfolio project.** [PayGuard](../../projects/README.md) and [DocQA](../../projects/README.md) build on this material.
+
 **What it is.** Learning patterns from data instead of hand-coding the rules. The core undergraduate ML course, and the foundation for everything in the AI area.
 
 **What you should be able to do afterwards.**
@@ -127,11 +129,11 @@ Interdisciplinary
 - Failure analysis and debugging
 - Responsible deployment and monitoring
 
-**Hands-on exercise.** Take one of the [project briefs](../projects/) and build it to a deployable standard: containerised, with a reproducible training pipeline, an evaluation report, and a README that lets someone else run it.
+**Hands-on exercise.** Take one of the [project briefs](../../projects/) and build it to a deployable standard: containerised, with a reproducible training pipeline, an evaluation report, and a README that lets someone else run it.
 
 **Resources.**
 - [Rules of Machine Learning](https://developers.google.com/machine-learning/guides/rules-of-ml) — free, practical
-- [Hidden Technical Debt in Machine Learning Systems](https://papers.nips.cc/paper_files/paper/2016/hash/86df7d8e4c101e7ab6e34b3731143b2f-Abstract.html) — the paper every ML engineer should read
+- [Hidden Technical Debt in Machine Learning Systems](https://proceedings.neurips.cc/paper_files/paper/2015/hash/86df7dcfd896fcaf2674f757a2463eba-Abstract.html) — the paper every ML engineer should read
 - [Made With ML](https://madewithml.com/) — free course on the full ML lifecycle
 - [Full Stack Deep Learning](https://fullstackdeeplearning.com/) — free course
 - [Designing Machine Learning Systems](https://www.oreilly.com/library/view/designing-machine-learning-systems/9781098107959/)
@@ -162,7 +164,7 @@ Interdisciplinary
 
 **Resources.**
 - [An Introduction to Statistical Learning](https://www.statlearning.com/) — the book, free PDF, with labs
-- [ISLR Python Lab](https://www.statlearning.com/resources/python-lab.html)
+- [ISLR Python Lab](https://www.statlearning.com/resources/)
 - [The Elements of Statistical Learning](https://hastie.su.domains/ElemStatLearn/) — free PDF, the deeper version
 - [scikit-learn: Cross-validation guidance](https://scikit-learn.org/stable/modules/cross_validation.html)
 
@@ -191,10 +193,10 @@ Interdisciplinary
 **Hands-on exercise.** Write a software ray tracer in Python first (100 lines is enough for a sphere and a plane), then port it to C++ or Rust and add reflections, soft shadows, and a BVH for acceleration. Render a scene with at least three materials and colour-correct the output.
 
 **Resources.**
-- [MIT 6.837 Computer Graphics](https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2010/)
+- [MIT 6.837 Computer Graphics](https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2012/)
 - [Ray Tracing in One Weekend](https://www.realtimerendering.com/raytracing/) — free book series, in-depth companion
 - [LearnOpenGL](https://learnopengl.com/) — free, the practical modern path
-- [The Graphics Codex](https://therealprocyon.github.io/graphics-codex/)
+- [The Graphics Codex](https://www.graphicscodex.com/)
 - [Scratchapixel](https://www.scratchapixel.com/) — full tutorials
 - [Peter Shirley's Ray Tracing in One Weekend series](https://www.realtimerendering.com/raytracing/)
 
@@ -226,7 +228,7 @@ Interdisciplinary
 - [Stanford CS231n](https://cs231n.stanford.edu/2025/) — notes, slides, and assignments, free
 - [CS231n (2024) schedule](https://cs231n.stanford.edu/2024/schedule.html)
 - [OpenCV Tutorials](https://docs.opencv.org/4.x/d9/df8/tutorial_root.html)
-- [Deep Learning for Computer Vision](https://www.cs.cmu.edu/~mhossain/ML4CV/) — free course
+- [Deep Learning for Computer Vision](https://cvg.cit.tum.de/teaching/ss2021/ml4cv) — free course
 - [Multiple View Geometry (Hartley and Zisserman)](http://www.robots.ox.ac.uk/~vgg/hzbook/) — free PDF
 
 ## Game Design and Programming
@@ -283,8 +285,8 @@ Interdisciplinary
 **Hands-on exercise.** Write a small CPU emulator with a simple ISA, then implement a pipelined version and measure the speedup. Separately, benchmark a deliberately cache-hostile loop against a cache-friendly rewrite and explain the difference with hardware counters.
 
 **Resources.**
-- [MIT 6.004 Computation Structures](https://computationstructures.github.io/course/) — the Beta processor labs
-- [Harris and Harris, Digital Design and Computer Architecture](https://eecs.coe.oregonstate.edu/~sherman/CoA_Art.pdf) — free PDF
+- [MIT 6.004 Computation Structures](https://computationstructures.org/) — the Beta processor labs
+- [Harris and Harris, Digital Design and Computer Architecture](https://pages.hmc.edu/harris/ddca/ddcarv.html) — companion site with free videos, exercises, and a RISC-V visualiser
 - [CSAPP (Bryant and O'Hallaron) chapters](https://www.cs.cmu.edu/afs/cs/academic/class/15213-f15/www/lectures/)
 - [riscv-isa.org specs](https://riscv.org/technical/specifications/)
 - [chipyard and Rocket Chip](https://chipyard.readthedocs.io/) — for building a processor in the open
@@ -315,7 +317,7 @@ Interdisciplinary
 **Resources.**
 - [MIT 6.035 Computer Language Engineering (Spring 2010)](https://ocw.mit.edu/courses/6-035-computer-language-engineering-spring-2010/)
 - [Crafting Interpreters by Bob Nystrom](https://craftinginterpreters.com/) — free online, the best way to learn this
-- [Compilers: Principles, Techniques, and Tools (the Dragon Book)](https://www.cs.princeton.edu/~asdz/courses/cos597E/s17/lectures/)
+- [Princeton COS 320 Compiling Techniques](https://www.cs.princeton.edu/courses/archive/spr26/cos320/) — lecture notes and assignments, following the Dragon Book
 - [Stanford CS143](https://web.stanford.edu/class/cs143/) — the companion course
 - [LLVM Tutorial](https://llvm.org/docs/TableGen/) — understand IR by reading it
 
@@ -343,11 +345,11 @@ Interdisciplinary
 **Hands-on exercise.** Write a small expression language evaluator in a purely functional style with a parser, a typed AST, and an environment-based evaluator. Then implement a list library (map, filter, fold) with laziness, and compare its performance against a strict version on a large infinite stream.
 
 **Resources.**
-- [Learn You a Haskell for Great Good](http://learnyouahaskell.com/) — free online
+- [Learn You a Haskell for Great Good](https://www.haskell.org/onlinereport/) — free online
 - [Programming in Haskell, 2nd edition](http://www.cs.nott.ac.uk/staff/joe/FP/FP.pdf) — free PDF
 - [MIT 6.001 Structure and Interpretation of Computer Programs](https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/) — the SICP course
-- [MIT 6.1930 Functional Programming](https://ocw.mit.edu/courses/6-1930-functional-programming-scheme-fall-2005/)
-- [Haskell.org Learn](https://learn.haskell.org/)
+- [MIT 6.001 Structure and Interpretation of Computer Programs](https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/) — the Scheme course, with the full video lecture series
+- [Haskell.org Learn](https://wiki.haskell.org/Functional_programming)
 - [Elm Guide](https://guide.elm-lang.org/) — friendly on-ramp to functional thinking
 
 ## Principles of Programming Languages
@@ -376,10 +378,10 @@ Interdisciplinary
 **Hands-on exercise.** Write a small type checker for a dynamically typed language with gradual typing annotations, using the theory of row polymorphism or union types. Implement a Hindley-Milner inference algorithm for a small expression language and show it inferring annotations you did not write.
 
 **Resources.**
-- [MIT 6.821 Programming Language Pragmatics](https://ocw.mit.edu/courses/6-821-programming-language-pragmatics-fall-2010/)
+- [MIT 6.821 Programming Language Pragmatics](https://ocw.mit.edu/courses/6-821-programming-languages-fall-2002/)
 - [Programming Language Pragmatics (Scott)](https://www.cs.cornell.edu/courses/cs312/2007sp/lectures/lec02.html)
 - [Stanford CS143](https://web.stanford.edu/class/cs143/)
-- [Types and Programming Languages (Pierce)](https://www.cis.upenn.edu/~bcpierce/courses/552-2008/resources/110113-Complete.pdf) — free PDF
+- [Types and Programming Languages (Pierce)](https://www.cis.upenn.edu/~bcpierce/tapl/index.html) — the author's site, with exercises and supplementary material
 - [A Type System for Ruby](https://github.com/sorbet/sorbet) — a modern case study in gradual typing
 
 ## Distributed and Parallel Computing
@@ -408,11 +410,11 @@ Interdisciplinary
 
 **Resources.**
 - [MIT 6.172 Performance Engineering of Software Systems](https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/)
-- [MIT 6.186 Introduction to Parallel Programming](https://ocw.mit.edu/courses/6-186-introduction-to-parallel-programming-spring-2012/)
+- [MIT 12.950 Parallel Programming for Multicore Machines](https://ocw.mit.edu/courses/12-950-parallel-programming-for-multicore-machines-using-openmp-and-mpi-january-iap-2010/)
 - [The Art of Multiprocessor Programming, 2nd ed](https://mitpress.mit.edu/9780267681469/the-art-of-multiprocessor-programming/) — free PDF
-- [CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-c-programming-guide/)
+- [CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/)
 - [OpenMP Specification](https://www.openmp.org/specifications/)
-- [DJVU cluster courses](https://www.dcs.gla.ac.uk/research/parallel/)
+- [Glasgow Parallel Programming Courses](https://www.dcs.gla.ac.uk/research/gpg/)
 
 ## Advanced Database Systems
 
@@ -443,8 +445,8 @@ Interdisciplinary
 - [CMU 15-445 Project: BusTub](https://15445.courses.cs.cmu.edu/fall2026/project1/)
 - [CMU 15-445 Project 2: Hashing](https://15445.courses.cs.cmu.edu/fall2026/project2/)
 - [The BusTub Educational Database Management System](https://github.com/cmu-db/bustub)
-- [DuckDB architecture blog](https://duckdb.org/2023/05/31/duckdb-architecture.html)
-- [CMU 15-795 Advanced Database Systems](https://15445.courses.cs.cmu.edu/adv/)
+- [DuckDB architecture blog](https://www.duckdb.org/2026/11/10/ducks-in-a-column)
+- [CMU 15-795 Advanced Database Systems](https://www.cs.cmu.edu/~15721-f25/)
 
 ## Electronic Commerce Technology
 
@@ -471,11 +473,11 @@ Interdisciplinary
 **Hands-on exercise.** Design and build a two-sided marketplace: sellers list items, buyers purchase, and the system handles payments, escrow, disputes, and seller payouts. Write the economics section: how does the platform make money, and what happens to both sides when you change the take rate?
 
 **Resources.**
-- [MIT 6.182 E-commerce and Digital Markets](https://ocw.mit.edu/courses/6-182-e-commerce-and-digital-markets-fall-2011/)
-- [Electronic Commerce by Turban](https://www.ftms.omni.hk/WB/BA2/ecommerce/chapter1.pdf) — free chapters
+- [MIT 14.27 Economics and E-Commerce](https://ocw.mit.edu/courses/14-27-economics-and-e-commerce-fall-2014/) — the economics of internet businesses: pricing, differentiation, and barriers to entry
+- [Electronic Commerce (Turban, King, Lee)](https://ocw.mit.edu/courses/14-27-economics-and-e-commerce-fall-2014/) — the MIT companion course, with full lecture notes and assignments on the economics of e-commerce
 - [Stripe API docs and guides](https://docs.stripe.com/)
 - [Platform Revolution](https://platformrevolution.com/) — the platform economics framing
-- [Matchmakers: The Economics of Multisided Platforms](https://www.ftms.omni.hk/WB/BA2/ecommerce/chapter1.pdf)
+- [Matchmakers: The Economics of Multisided Platforms](https://www.harvard.com/chan/economics_of_multisided_platforms/January2014.pdf)
 
 ## Modern Technologies on the Web
 
@@ -502,7 +504,7 @@ Interdisciplinary
 **Hands-on exercise.** Build a single-page application that renders a large, interactive data view and stays under a performance budget. Then use Chrome DevTools to record a trace, find the layout thrashing in your code, and fix it. Document the before and after metrics.
 
 **Resources.**
-- [MIT 6.034 Web Programming](https://ocw.mit.edu/courses/6-034-web-programming-fall-2011/)
+- [MIT 6.171 Software Engineering for Web Applications](https://ocw.mit.edu/courses/6-171-software-engineering-for-web-applications-fall-2003/) — concurrency, caching, and the failure modes specific to internet applications
 - [web.dev](https://web.dev/) — Chrome team's guidance, excellent
 - [MDN Web Docs](https://developer.mozilla.org/en-US/) — the reference
 - [HTML Crash Course](https://www.roadmap.sh/frontend)
@@ -538,7 +540,7 @@ Interdisciplinary
 - [Android Developers](https://developer.android.com/) — official guides
 - [Apple Developer Documentation](https://developer.apple.com/documentation/) — official guides
 - [Android Architecture Blueprints](https://github.com/android/architecture-samples) — real-world patterns
-- [Flutter Learning](https://docs.flutter.dev/get-started/learn)
+- [Flutter Learning](https://docs.flutter.dev/get-started)
 - [React Native Docs](https://reactnative.dev/docs/getting-started)
 
 ## Legal Aspects of Computing
@@ -601,11 +603,11 @@ Interdisciplinary
 
 **Resources.**
 - [MIT 6.858 Computer Systems Security](https://pdos.csail.mit.edu/6.858/2023/)
-- [MIT 6.858 OCW (Fall 2023)](https://ocw.mit.edu/courses/6-858-computer-systems-security-fall-2023/)
+- [MIT 6.858 OCW lecture notes](https://ocw.mit.edu/courses/6-858-computer-systems-security-fall-2014/)
 - [OWASP Web Security Testing Guide](https://owasp.org/www-project-web-security-testing-guide/)
 - [OWASP Top 10](https://owasp.org/www-project-top-ten/)
 - [Google's Fuzzing Blog](https://googleprojectzero.blogspot.com/) — the best fuzzing writing
-- [Computer Networks and Internets (Comer)](https://www.cs.utexas.edu/~comer/TCPIP/TCPIP.html)
+- [Computer Networks and Internets (Comer)](https://www.mcmaster.ca/~comer/TCPIP/)
 
 ## Cryptography
 
@@ -638,8 +640,8 @@ Interdisciplinary
 **Resources.**
 - [Dan Boneh's Cryptography Course (Stanford/ Coursera)](https://crypto.stanford.edu/~dabo/courses/OnlineCrypto/) — the best online cryptography course
 - [Cryptography I and II (Boneh, Coursera)](https://www.coursera.org/learn/cryptography) — with Dan Boneh
-- [A Graduate Course in Applied Cryptography (Boneh, Shoup)](https://crypto.stanford.edu/~dabo/coursebook/) — free PDF
-- [Cryptography Engineering (Designers, Ristenpart, Yilek)](https://crypto.cs.princeton.edu/ct-course/)
+- [A Graduate Course in Applied Cryptography (Boneh, Shoup)](https://crypto.stanford.edu/~dabo/cryptobook/) — free PDF
+- [Cornell CS 4830 Cryptography lecture notes](http://www.cs.cornell.edu/courses/cs4830/2010fa/lecnotes.pdf) — Ristenpart's course notes on the engineering side: what breaks in practice, and why textbook constructions fail when implemented
 - [Serious Crypto](https://seriouscrypto.com/) — practical API misuse
 - [Cryptohack](https://cryptohack.org/) — challenges
 
@@ -668,8 +670,8 @@ Interdisciplinary
 **Hands-on exercise.** Implement a quantum circuit simulator supporting at least 10 qubits, then implement Grover's search and Shor's algorithm on it, and verify the results against classical brute force on small inputs. Then estimate the qubit count a real RSA-2048 attack would need.
 
 **Resources.**
-- [MIT 6.3700 Quantum Information Science](https://ocw.mit.edu/courses/6-3700-quantum-information-science-i-spring-2024/)
-- [MIT 6.641 Quantum Computation](https://ocw.mit.edu/courses/6-641-electrical-engineering-and-computer-science-6-641-quantum-computation-fall-2018/)
+- [MIT 18.435J Quantum Computation](https://ocw.mit.edu/courses/18-435j-quantum-computation-fall-2003/) — the standard graduate treatment
+- [MIT 6.3700 Quantum Information Science](https://ocw.mit.edu/courses/8-370x-quantum-information-science-i-spring-2018/) — the newer course, in its first offering
 - [Nielsen and Chuang, Quantum Computation and Quantum Information](http://www.mcmaster.ca/~nielsen/quantum/) — the standard reference
 - [Qiskit textbook](https://qiskit.qotlabs.org/learning/) — free, practical
 - [Quantum Country](https://quantum.country/) — the best explanations
@@ -700,9 +702,9 @@ Interdisciplinary
 **Hands-on exercise.** Take a public gene expression dataset, run a full analysis: quality control, normalisation, differential expression, and pathway enrichment. Write the pipeline as a reproducible container.
 
 **Resources.**
-- [MIT 6.874 Computational Functional Genomics](https://ocw.mit.edu/courses/6-874-computational-functional-genomics-fall-2014/)
+- [MIT 7.90J Computational Functional Genomics](https://ocw.mit.edu/courses/7-90j-computational-functional-genomics-spring-2005/)
 - [Stanford CS262 Advanced Topics in Computational Biology](https://web.stanford.edu/class/cs262/)
-- [Biopython Tutorial](https://biopython.org/docs/master/Tutorial/)
+- [Biopython Tutorial](https://biopython.org/docs/latest/Tutorial/)
 - [Rosalind](https://rosalind.info/) — problems, excellent for interview prep
 - [The Human Genome Project](https://www.genome.gov/)
 - [Bioconductor](https://bioconductor.org/) — the R ecosystem for this field
@@ -732,10 +734,10 @@ Interdisciplinary
 **Hands-on exercise.** In a physics simulator, build a 2D robot that reaches a goal while avoiding obstacles: implement a global A* planner, a local controller, and add sensor noise. Then reproduce a known failure mode and diagnose it from the logs.
 
 **Resources.**
-- [MIT 6.941 Robotics: Science and Systems](https://ocw.mit.edu/courses/6-941-robotics-science-and-systems-fall-2013/)
-- [MIT 6.965 Robotics for Manipulation](https://ocw.mit.edu/courses/6-965-robotics-for-manipulation-fall-2012/)
-- [Modern Robotics (Lynch and Park)](https://hades.mech.northwestern.edu/index.php/Modern_Robotics/) — free book and videos
-- [Probabilistic Robotics (Thrun, Burgard, Fox)](https://www.probabilistic-robotics.org/) — the standard reference
+- [MIT 6.941 Robotics: Science and Systems](https://ocw.mit.edu/courses/6-4210-robotic-manipulation-fall-2022/)
+- [MIT 6.4210 Robotic Manipulation](https://ocw.mit.edu/courses/6-4210-robotic-manipulation-fall-2022/) — perception, planning, and control for manipulation, with simulation-based projects
+- [Modern Robotics (Lynch and Park)](https://modernrobotics.northwestern.edu/) — free book and videos
+- [Probabilistic Robotics (Thrun, Burgard, Fox)](http://robots.stanford.edu/probabilistic-robotics/) — the standard reference
 - [Gazebo](https://gazebosim.org/) — free simulator
 - [Understanding RL](https://spinningup.openai.com/en/latest/index.html) — free course with RL fundamentals
 
@@ -765,10 +767,10 @@ Interdisciplinary
 
 **Resources.**
 - [MIT 18.335J Introduction to Numerical Methods](https://ocw.mit.edu/courses/18-335j-introduction-to-numerical-methods-spring-2019/)
-- [Scientific Computing (Heath)](https://www.cs.utexas.edu/users/pingali/CS380K/2013/papers/scicomp.pdf) — free PDF
-- [Computational Physics](https://www.computationalphysics.info/) — free book
+- [Scientific Computing (Heath)](https://heath.cs.illinois.edu/scicomp/notes/) — free lecture slides for every chapter
+- [Computational Physics](https://github.com/CompPhysics/ComputationalPhysics) — free book
 - [Julia: Numerical Computing](https://docs.julialang.org/en/v1/manual/parallel-computing/)
-- [Reproducible Research](https://www.scipy.org/scientific-articles/)
+- [Reproducible Research](https://www.scipy.org/)
 - [Netlib Repository](https://www.netlib.org/)
 
 ## Implementation, Testing and Maintenance
@@ -797,7 +799,7 @@ Interdisciplinary
 **Hands-on exercise.** Take an unfamiliar open source project, set up a working test environment, and add a test suite that covers the core paths. Then introduce a bug, watch your tests catch it, and fix it.
 
 **Resources.**
-- [MIT 6.102 Software Construction](https://ocw.mit.edu/courses/6-102-software-construction-fall-2010/)
+- [MIT 6.005 Elements of Software Construction](https://ocw.mit.edu/courses/6-005-elements-of-software-construction-fall-2008/)
 - [The Missing Semester](https://missing.csail.mit.edu/) — free, covers tooling every engineer needs
 - [Google's Software Engineering Practices](https://google.github.io/eng-practices/)
 - [The Pragmatic Programmer](https://pragprog.com/titles/tpp20/the-pragmatic-programmer-20th-anniversary-edition/)
@@ -832,8 +834,12 @@ Interdisciplinary
 
 **Resources.**
 - [Google's Software Engineering Practices](https://google.github.io/eng-practices/) — free and complete
-- [Software Engineering at Google](https://abseil.io/resources/swe-book/html/) — free online
+- [Software Engineering at Google](https://abseil.io/resources/swe-book) — free online
 - [Agile Manifesto](https://agilemanifesto.org/) — read the principles
 - [Scrum Guide](https://scrumguides.org/scrum-guide.html)
 - [Accelerate](https://itrevolution.com/product/accelerate/) — the research behind the DORA metrics
 - [Peopleware](https://www.oreilly.com/library/view/peopleware-2nd/9780321837527/)
+
+---
+
+**Continue reading.** [Engineering Foundations](../engineering-foundations/) · [Core Courses](../core-courses/) · [Capstone and Internship](../capstone/)

@@ -42,10 +42,11 @@ Good topics are: narrow enough to finish, in an area you have coursework behind,
 | Write-up and presentation | 2-3 weeks | Report, slides, poster, demo |
 
 **Resources.**
-- [CMU 15-401 Capstone project guidance](https://www.cs.cmu.edu/~murtas42/capstone/)
+- [CMU 15-411 Compiler Design](https://www.cs.cmu.edu/~411/) — a real compiler project course, for reference on scoping a capstone
 - [The Capstone Design Guide](https://engineering.purdue.edu/ece/escourses/capstone/)
 - [ACM Capstone Design](https://www.acm.org/education/curricular-resources/capstone-design)
-- [Writing for Computer Science](https://www.cs.cmu.edu/~mcs/15451-f23/)
+- [Writing for Computer Science (Zobel)](https://link.springer.com/book/10.1007/978-1-4471-6639-9) — the standard academic writing guide
+- [Cambridge Computer Laboratory writing course](https://www.cl.cam.ac.uk/teaching/1415/C00/writing.html) — free lecture notes and videos on technical writing
 
 ## Internship
 
@@ -73,6 +74,10 @@ Good topics are: narrow enough to finish, in an area you have coursework behind,
 
 **Resources.**
 - [Tech Interview Handbook](https://www.techinterviewhandbook.org/) — the best guide to the whole process
-- [Grind 101](https://www.techinterviewhandbook.org/grind101/) — for the preparation itself
+- [Grind 101](https://www.techinterviewhandbook.org/) — for the preparation itself
 - [Engineering Internships at Google](https://careers.google.com/how-we-hire/engineering-internships/)
-- [MIT 6.179 Internships](https://ocw.mit.edu/courses/6-179-internships-fall-2009/)
+- [Engineering Internships at Google](https://careers.google.com/how-we-hire/engineering-internships/)
+
+---
+
+**Continue reading.** [Core Courses](../core-courses/) · [Electives](../electives/) · [Projects](../../projects/)

@@ -65,9 +65,13 @@ Non-local applicants need to meet the university's English language requirement,
 
 | Your background | Start with |
 | --- | --- |
-| Strong ML, want LLMs | [AI & ML](ai-ml/) |
-| Strong systems, want security | [Security](security/) |
-| Finance background, want quant | [Financial Computing and Web3](fintech-web3/) |
-| Want to work with data at scale | [Data and Systems](data-systems/) |
-| Want graphics or vision | [Multimedia](multimedia/) |
+| Strong ML, want LLMs | [AI & ML](../ai-ml/) |
+| Strong systems, want security | [Security](../security/) |
+| Finance background, want quant | [Financial Computing and Web3](../fintech-web3/) |
+| Want to work with data at scale | [Data and Systems](../data-systems/) |
+| Want graphics or vision | [Multimedia](../multimedia/) |
 | Want the most flexibility | General stream, and read across all five |
+
+---
+
+**Continue reading.** [AI and ML](../ai-ml/) · [Cyber Security](../security/) · [Financial Computing and Web3](../fintech-web3/) · [Data and Systems](../data-systems/) · [Multimedia](../multimedia/) · [Projects](../../projects/)

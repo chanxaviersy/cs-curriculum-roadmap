@@ -41,7 +41,7 @@ Research           Topic in Information Security
 
 **Resources.**
 - [MIT 6.858 Computer Systems Security](https://pdos.csail.mit.edu/6.858/2023/) — lectures, labs, and guest talks
-- [MIT 6.858 OCW (Fall 2023)](https://ocw.mit.edu/courses/6-858-computer-systems-security-fall-2023/)
+- [MIT 6.858 OCW lecture notes](https://ocw.mit.edu/courses/6-858-computer-systems-security-fall-2014/)
 - [OWASP Web Security Testing Guide](https://owasp.org/www-project-web-security-testing-guide/)
 - [OWASP Top 10](https://owasp.org/www-project-top-ten/)
 - [PortSwigger Web Security Academy](https://portswigger.net/web-security) — free, hands-on labs
@@ -74,9 +74,9 @@ Research           Topic in Information Security
 **Hands-on exercise.** In a legal, isolated lab environment, complete a structured exploitation chain: initial access, privilege escalation, lateral movement, and exfiltration simulation. Write the full walkthrough with mitigations for each step, then verify the mitigations close the chain.
 
 **Resources.**
-- [MIT 6.858 labs](https://pdos.csail.mit.edu/6.858/2023/labs.html)
-- [The Shellcoder's Handbook](https://www.wiley.com/en-us/The+Shellcoder%27s+Handbook%2C+2nd+Edition-p-9780470085231)
-- [Practical Binary Security](https://github.com/pwntestshell)
+- [MIT 6.858 labs](https://pdos.csail.mit.edu/6.858/2024/)
+- [The Shellcoder's Handbook](https://www.wiley.com/en-us/the-shellcoder's-handbook-discovering-and-exploiting-security-holes-2nd-edition-p-9780470080238)
+- [pwn.college binary exploitation track](https://pwn.college/intro-to-cybersecurity/binary-exploitation/)
 - [cryptohack](https://cryptohack.org/) — crypto challenges
 - [CTF Wiki](https://ctf-wiki.org/) — free, comprehensive
 - [CSAW CTF writeups](https://github.com/ctfs)
@@ -108,11 +108,11 @@ Research           Topic in Information Security
 **Hands-on exercise.** Analyse a set of deliberately obfuscated binaries in a sandbox. For each, produce a behaviour report: what it does, how it hides it, what it talks to, and what indicators you would extract for detection.
 
 **Resources.**
-- [Practical Binary Security](https://github.com/pwntestshell) — free course material
+- [how2heap](https://github.com/shellphish/how2heap) — heap exploitation techniques, each verified against a specific glibc version
 - [Reverse Engineering for Beginners](https://beginners.re/) — free book
-- [The Ghidra book](https://ghidra.re/ghidra_docs/book/) — free
-- [Practical Reverse Engineering](https://www.wiley.com/en-us/Practical+Reverse+Engineering%3A+-+p-9781118988359)
-- [Malware Analysis Techniques](https://www.malwarebytes.com/company/resources/malware-analysis-techniques/)
+- [The Ghidra book](https://www.ghidrabook.com/) — free
+- [Practical Reverse Engineering](https://www.wiley.com/en-us/Practical+Reverse+Engineering%3A+x86%2C+x64%2C+ARM%2C+Windows+Kernel%2C+Reversing+Tools%2C+and+Obfuscation-p-x000714736)
+- [FIRST Malware Analysis Framework](https://www.first.org/global/sigs/malware/ma-framework/) — static, behavioural, and code analysis, with lab design guidance
 - [YARA rules documentation](https://yara.readthedocs.io/en/stable/)
 
 ## Digital Investigation and Forensics
@@ -142,11 +142,11 @@ Research           Topic in Information Security
 **Hands-on exercise.** Work a complete incident from disk image to report: acquire the image, recover the relevant artefacts, build a timeline, identify the intrusion vector, and write a report with confidence levels on each conclusion.
 
 **Resources.**
-- [SANS Digital Forensics and Incident Response resources](https://www.sans.org/information-forensics)
-- [The DFIR Training Resources repository](https://github.com/dfir-training)
+- [SANS Digital Forensics and Incident Response resources](https://www.sans.org/)
+- [Practical Windows Forensics lab](https://github.com/bluecapesecurity/PWF) — build a Windows forensic image and work through a real incident
 - [Volatility 3 documentation](https://volatility3.readthedocs.io/)
 - [Autopsy](https://www.autopsy.com/) — free forensic suite
-- [Digital Forensics and Incident Response (Johansen)](https://www.wiley.com/en-us/Digital+Forensics+and+Incident+Response%3E+3rd+Edition-p-9781119808687)
+- [Digital Forensics and Incident Response (Johansen)](https://www.packtpub.com/en-gb/product/digital-forensics-and-incident-response-9781803238678)
 
 ## Legal Protection of Digital Property
 
@@ -198,3 +198,7 @@ Research           Topic in Information Security
 **What it is.** Covered in detail in the [AI and Machine Learning](../ai-ml/) section. Included here because it is a natural bridge between the two areas, and the combination of security background plus AI coursework is a strong combination in the job market.
 
 **Recommended order.** Take *Introduction to Cyber Security* first, then *Security and Privacy in AI Systems*. The reverse order leaves too many gaps.
+
+---
+
+**Continue reading.** [Structure and Streams](../structure/) · [AI and Machine Learning](../ai-ml/) · [Projects](../../projects/)

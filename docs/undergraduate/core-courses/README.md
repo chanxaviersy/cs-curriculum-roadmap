@@ -75,7 +75,7 @@ Programming II ──> Software Engineering ────────────
 **Hands-on exercise.** Write a small assembler for a toy stack-machine instruction set, then compile a simple expression language into it and execute the result. Measure how instruction count changes when you replace naive branching with jump tables.
 
 **Resources.**
-- [MIT 6.004 Computation Structures](https://computationstructures.github.io/course/) — full lecture notes, worksheets, and 11 online labs including a complete RISC processor
+- [MIT 6.004 Computation Structures](https://computationstructures.org/) — full lecture notes, worksheets, and 11 online labs including a complete RISC processor
 - [MIT 6.004 lecture notes PDF](https://computationstructures.org/lectures/lectures.pdf)
 - [MIT 6.004 (Spring 2009) OCW lecture notes](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2009/pages/lecture-notes/)
 - [riscv-isa.org](https://riscv.org/technical/specifications/) — RISC-V spec, well written
@@ -106,8 +106,8 @@ Programming II ──> Software Engineering ────────────
 **Resources.**
 - [MIT 6.042J Mathematics for Computer Science (Fall 2010)](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/) — the standard course, full notes and exams
 - [MIT 6.042J (Spring 2015) notes](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/)
-- [Discrete Mathematics: An Open Introduction](https://openlogicproject.org/textbook/discrete-mathematics-open-introduction/) — free, genuinely good
-- [Mathematics for Computer Science (Lehman, Leighton, Meyer)](https://people.eecs.berkeley.edu/~mumford/courses/289-14/Feldman_Lehman_Leighton_Meyer_MCS.pdf) — free PDF of the book
+- [Discrete Mathematics: An Open Introduction](https://discrete.openmathbooks.org/dmoi4.html) — free, genuinely good
+- [Mathematics for Computer Science (Lehman, Leighton, Meyer)](https://web.mit.edu/6.042/) — free PDF of the book
 
 ## Object-oriented Programming and Java
 
@@ -134,7 +134,7 @@ Programming II ──> Software Engineering ────────────
 
 **Resources.**
 - [Java Tutorials (Oracle)](https://docs.oracle.com/javase/tutorial/) — the official walkthrough
-- [Effective Java, 3rd edition](https://dev.to/author/effective-java-se) — read this twice
+- [Effective Java, 3rd edition](https://www.oreilly.com/library/view/effective-java-3rd-edition/9780134686097/) — read this twice
 - [Java Language Specification (JLS SE 21)](https://docs.oracle.com/javase/specs/jls/se21/html/)
 - [Baeldung Java Guides](https://www.baeldung.com/java-*) — practical recipes
 
@@ -166,7 +166,7 @@ Programming II ──> Software Engineering ────────────
 - [MIT 6.1810 OCW (Fall 2023)](https://ocw.mit.edu/courses/6-1810-operating-system-engineering-fall-2023/)
 - [Operating Systems: Three Easy Pieces](https://pages.cs.wisc.edu/~remzi/OSTEP/) — free, modern, well-written
 - [The Little Book of Semaphores](https://mitpress.mit.edu/9780262546468/the-little-book-of-semaphores/) — free PDF
-- [xv6 book](https://pdos.csail.mit.edu/6.1810/2023/xv6-book.pdf)
+- [xv6 book](https://pdos.csail.mit.edu/6.1810/2025/xv6/book-riscv-rev5.pdf)
 
 ## Design and Analysis of Algorithms
 
@@ -201,6 +201,8 @@ Programming II ──> Software Engineering ────────────
 
 ## Introduction to Database Management Systems
 
+**Portfolio project.** [CampusMart](../../projects/README.md) builds on this material.
+
 **What it is.** How data is stored, indexed, queried, and kept consistent. Everything from SQL syntax up to query optimisation and transaction isolation.
 
 **What you should be able to do afterwards.**
@@ -230,7 +232,7 @@ Programming II ──> Software Engineering ────────────
 - [CMU 15-445/645 Intro to Database Systems (Fall 2026)](https://15445.courses.cs.cmu.edu/fall2026/schedule.html) — slides, notes, videos, and projects
 - [CMU 15-445 (Spring 2025) schedule](https://15445.courses.cs.cmu.edu/spring2025/schedule.html)
 - [Berkeley CS186 (Spring 2025)](https://cs186berkeley.net/sp25/) — notes and discussion slides
-- [Database System Concepts](https://www.cs.cmu.edu/~15445/courses/notes/) — the standard textbook, free slides
+- [Database System Concepts](https://15445.courses.cs.cmu.edu/) — the standard textbook, free slides
 - [PostgreSQL Documentation](https://www.postgresql.org/docs/current/) — read the internals chapters
 - [CMU 15-445 Project: BusTub](https://15445.courses.cs.cmu.edu/fall2026/project1/) — the educational RDBMS to build
 
@@ -268,6 +270,8 @@ Programming II ──> Software Engineering ────────────
 
 ## Software Engineering
 
+**Portfolio project.** [CampusMart](../../projects/README.md) builds on this material.
+
 **What it is.** The capstone of the core. How to build software that other people can change six months later.
 
 **What you should be able to do afterwards.**
@@ -292,8 +296,12 @@ Programming II ──> Software Engineering ────────────
 **Hands-on exercise.** Take a public-domain codebase of moderate size (or a well-scoped project of your own) and do a real maintenance cycle: write a characterisation test suite against current behaviour, identify and document three real defects, fix one and leave two with failing tests, then refactor one module behind the safety net of the tests. Write up the before and after.
 
 **Resources.**
-- [MIT 6.102/6.166 Software Construction](https://ocw.mit.edu/courses/6-102-software-construction-fall-2010/) — the "how to write readable code" course
+- [MIT 6.005 Elements of Software Construction](https://ocw.mit.edu/courses/6-005-elements-of-software-construction-fall-2008/) — the "how to write readable code" course
 - [Google's Software Engineering Practices](https://google.github.io/eng-practices/) — free, short, and genuinely how it is done
 - [Clean Code (Robert C. Martin)](https://www.oreilly.com/library/view/clean-code-a/9780136083238/) — controversial but useful
-- [Refactoring, 2nd edition](https://www.refactoring.com/catalog/Refactoring-2nd-Edition.html)
-- [Software Engineering at Google](https://abseil.io/resources/swe-book/html/) — free online
+- [Refactoring, 2nd edition](https://martinfowler.com/books/refactoring.html)
+- [Software Engineering at Google](https://abseil.io/resources/swe-book) — free online
+
+---
+
+**Continue reading.** [Engineering Foundations](../engineering-foundations/) · [Electives](../electives/) · [Capstone and Internship](../capstone/)

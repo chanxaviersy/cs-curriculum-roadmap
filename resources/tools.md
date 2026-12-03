@@ -290,7 +290,7 @@ Interactive notebooks.
 
 **MATLAB or Julia**
 If your course requires one.
-- [julia-lang.org](https://julialang.org/)
+- [julialang.org](https://julialang.org/)
 
 **Desmos**
 Visualising functions, for building intuition.
@@ -302,4 +302,4 @@ Visualising functions, for building intuition.
 - [The Shell Guide](https://mywiki.wooledge.org/BashGuide) — the best bash reference
 - [Explaining Shell to Your Friends](https://explainshell.com/) — understand what a command line actually does
 - [git-scm.com/book](https://git-scm.com/book/en/v2) — Pro Git, free
-- [Docker Curriculum](https://dockercurriculum.com/) — free and well structured
+- [Docker official getting-started workshop](https://docs.docker.com/get-started/workshop/) — free and well structured

@@ -48,7 +48,7 @@ Research             Topic in Multimedia Computing
 - [CS231n (2024) schedule](https://cs231n.stanford.edu/2024/schedule.html)
 - [OpenCV tutorials](https://docs.opencv.org/4.x/d9/df8/tutorial_root.html)
 - [Multiple View Geometry (free PDF)](http://www.robots.ox.ac.uk/~vgg/hzbook/)
-- [Deep Learning for Computer Vision (free course)](https://www.cs.cmu.edu/~mhossain/ML4CV/)
+- [Stanford CS231n: Deep Learning for Computer Vision](https://cs231n.stanford.edu/) — free course notes, assignments, and video lectures
 - [Papers With Code: object detection and segmentation leaderboards](https://paperswithcode.com/task/object-detection)
 
 ## Pattern Recognition and Applications
@@ -79,10 +79,10 @@ Research             Topic in Multimedia Computing
 **Hands-on exercise.** From first principles, derive the maximum a posteriori classifier for a Gaussian mixture, then implement it and compare to a k-means clustering on the same data. Explain why the results differ. Then reimplement logistic regression and an SVM, and check them against library versions on a dataset where you can verify the boundary is correct.
 
 **Resources.**
-- [Pattern Recognition and Machine Learning (Bishop) — free PDF](https://www.microsoft.com/en-us/research/wp-content/uploads/2007/01/prml-book.pdf)
+- [Pattern Recognition and Machine Learning (Bishop) — free PDF](https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf)
 - [MIT 6.034 AI (Fall 2010)](https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/)
 - [Stanford CS229 lecture notes](https://cs229.stanford.edu/main_notes.pdf)
-- [PRML solutions and the book's own page](https://www.microsoft.com/en-us/research/groups/neal/publications/book.php)
+- [CMU 10-315 Machine Learning](https://www.cs.cmu.edu/~10315/) — the course schedule lists every free textbook, including PRML
 - [scikit-learn User Guide](https://scikit-learn.org/stable/user_guide.html)
 
 ## Multimedia Technologies
@@ -112,12 +112,12 @@ Research             Topic in Multimedia Computing
 **Hands-on exercise.** Implement a from-scratch image codec: DCT transform, quantisation, zigzag scan, and entropy coding. Compare the rate-distortion curve against JPEG at the same quality, and explain the gap. Then transcode a video between codecs and measure quality at matched bitrate.
 
 **Resources.**
-- [MIT 6.054J Digital Communication](https://ocw.mit.edu/courses/6-054j-digital-communication-spring-2010/)
-- [JPEG Committee (JFIF) reference](https://www.jpeg.org/public/)
+- [MIT 6.450 Principles of Digital Communication](https://ocw.mit.edu/courses/6-450-principles-of-digital-communication-i-fall-2009/)
+- [JPEG Committee (JFIF) reference](https://jpeg.org/)
 - [AOMedia AV1 specification](https://aomediacodec.github.io/av1-spec/)
 - [FFmpeg documentation](https://ffmpeg.org/documentation.html)
 - [Xiph.org video codecs resources](https://xiph.org/video/)
-- [Video Codecs by Mathis](https://github.com/MathisR/video_codecs)
+- [Introduction to Video Technology](https://github.com/leandromoreira/digital_video_introduction) — hands-on with AV1, VP9, HEVC, and FFmpeg
 
 ## User Interface Design and Development
 
@@ -148,13 +148,13 @@ Research             Topic in Multimedia Computing
 **Hands-on exercise.** Redesign a real interface that you find frustrating. Run five usability sessions, identify the actual problems from observation rather than opinion, produce three prototype iterations, and re-test. Document what changed and whether it measurably improved task completion time.
 
 **Resources.**
-- [MIT 6.815 Human-Computer Interaction](https://ocw.mit.edu/courses/6-815-user-interface-design-fall-2010/)
+- [MIT 6.831 User Interface Design and Implementation](https://ocw.mit.edu/courses/6-831-user-interface-design-and-implementation-spring-2011/)
 - [Stanford CS247 Human-Computer Interaction Design](https://web.stanford.edu/class/cs247/)
 - [Nielsen Norman Group articles](https://www.nngroup.com/articles/) — free, practical, excellent
 - [WCAG 2.2 guidelines](https://www.w3.org/TR/WCAG22/)
 - [Refactoring UI (free section)](https://www.refactoringui.com/)
 - [Material Design](https://m3.material.io/) and [Apple HIG](https://developer.apple.com/design/human-interface-guidelines/)
-- [NN/g articles on accessibility](https://www.nngroup.com/articles/accessibility/)
+- [NN/g articles on accessibility](https://www.nngroup.com/topic/accessibility/)
 
 ## Smart Phone Apps Development
 
@@ -192,7 +192,7 @@ Research             Topic in Multimedia Computing
 - [SwiftUI documentation](https://developer.apple.com/documentation/swiftui)
 - [Jetpack Compose documentation](https://developer.android.com/jetpack/compose/documentation)
 - [React Native docs](https://reactnative.dev/docs/getting-started)
-- [Flutter learning resources](https://docs.flutter.dev/get-started/learn)
+- [Flutter learning resources](https://docs.flutter.dev/get-started)
 
 ## Game Design and Development
 
@@ -262,13 +262,13 @@ Research             Topic in Multimedia Computing
 **Hands-on exercise.** Take a dataset you know well and build three visualisations answering three different questions. Then deliberately build a misleading version of one, show it to someone, and see whether they draw the wrong conclusion. That experiment is the best way to internalise why honesty is a design constraint.
 
 **Resources.**
-- [Visualization: A Computational Perspective (free slides)](https://www.cs.unm.edu/~schubert/vis2020/slides/vis2020.pdf)
-- [MIT 6.859 / 6.872 Visualization](https://visp.csail.mit.edu/)
+- [Data Visualization: Principles and Practice (Telea)](https://www.cs.rug.nl/svcg/DataVisualizationBook/Slides) — free slides for the whole book
+- [MIT 6.859 / 6.872 Visualization](https://vis.csail.mit.edu/classes/6.859/)
 - [Fundamentals of Data Visualization (free online)](https://clauswilke.com/dataviz/)
 - [From Data to Viz](https://www.data-to-viz.com/) — decision tree for chart choice
 - [Observable Plot](https://observablehq.com/plot/) and [Vega-Lite](https://vega.github.io/vega-lite/docs/)
 - [Data Visualization Society](https://www.datavizsociety.org/)
-- [The Data Visualisation Catalogue](https://www.datavisualisationcatalogue.com/)
+- [The Data Visualisation Catalogue](https://www.datavizcatalogue.com/)
 
 ## Data-driven Computer Animation
 
@@ -298,11 +298,11 @@ Research             Topic in Multimedia Computing
 **Hands-on exercise.** Build a procedural character animation system: a spring-based secondary motion layer (hair, cloth, tails) on top of a keyframed base animation, with a parameter you can dial from stiff to floppy. Then apply the same technique to a walking cycle and evaluate whether the result reads correctly.
 
 **Resources.**
-- [MIT 6.861 Graphics and Animation](https://ocw.mit.edu/courses/6-861-fall-2010-graphics-and-animation/)
-- [The Graphics Codex](https://therealprocyon.github.io/graphics-codex/)
+- [MIT 6.838 Algorithms for Computer Animation](https://ocw.mit.edu/courses/6-838-algorithms-for-computer-animation-fall-2002/)
+- [The Graphics Codex](https://www.graphicscodex.com/)
 - [Computer Animation: Algorithms and Techniques](https://www.cs.cmu.edu/afs/cs.cmu.edu/462/projects/assn2/anim-technique.pdf) — free PDF
-- [Spring physics for game animation](https://blog.machine-learning.com/)
-- [Pixar:rigging and animation resources](https://www.pixar.com/our-story-pixar-rendering)
+- [Spring physics for game animation](https://ocw.mit.edu/courses/6-838-algorithms-for-computer-animation-fall-2002/)
+- [Pixar's rendering story](https://www.pixar.com/our-story)
 - [Blender manual](https://docs.blender.org/manual/en/latest/)
 
 ## Topic in Multimedia Computing
@@ -316,3 +316,7 @@ Research             Topic in Multimedia Computing
 - [SIGGRAPH Papers Archive](https://dl.acm.org/doi/proceedings/10.1145)
 - [CVPR and ICCV proceedings](https://openaccess.thecvf.com/)
 - [Transactions on Graphics](https://dl.acm.org/journal/toG)
+
+---
+
+**Continue reading.** [Structure and Streams](../structure/) · [AI and Machine Learning](../ai-ml/) · [Projects](../../projects/)

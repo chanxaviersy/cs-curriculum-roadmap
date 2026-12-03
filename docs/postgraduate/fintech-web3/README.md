@@ -41,11 +41,12 @@ Research            Topic in Financial Computing
 **Hands-on exercise.** Build an order book simulator that generates synthetic order flow, maintains a matching engine, and produces a price series. Then implement a simple market-making strategy and measure its PnL after realistic transaction costs. The transaction cost part matters more than the strategy.
 
 **Resources.**
-- [MIT 6.251J Market Microstructure](https://ocw.mit.edu/courses/6-251j-market-microstructure-fall-2011/)
+- [Oxford Market Microstructure and Algorithmic Trading](https://courses.maths.ox.ac.uk/course/info.php?id=6483) — limit order books, Almgren-Chriss execution, and optimal market making
+- [MIT 15.450 Analytics of Finance](https://ocw.mit.edu/courses/15-450-analytics-of-finance-fall-2010/) — simulation methods for pricing and portfolio choice
 - [MIT 15.433 Investments](https://ocw.mit.edu/courses/15-433-investments-spring-2003/)
-- [Algorithmic and High-Frequency Trading](https://www.cambridge.org/core/books/algorithmic-and-highfrequency-trading/9781107048224)
+- [Algorithmic Trading (MIT 15.450 lecture notes and simulations)](https://ocw.mit.edu/courses/15-450-analytics-of-finance-fall-2010/pages/lecture-notes/)
 - [Advances in Financial Machine Learning](https://www.wiley.com/en-us/Advances+in+Financial+Machine+Learning%2C+1st+Edition-p-9781119482086)
-- [Quantitative Trading (free draft chapters)](https://www.daiversityofideas.com/bob/files/basicquantitativefinance.html)
+- [Quantitative Trading (Ernest Chan)](https://epchan.com/) — the author's own site, with book notes and essays
 
 ## Machine Learning in Trading and Finance
 
@@ -76,12 +77,13 @@ Research            Topic in Financial Computing
 **Hands-on exercise.** Build a leak-free backtest framework, then test five strategies of increasing complexity. Apply the Deflated Sharpe Ratio to see which of them survive the multiple-testing correction. The ones that do not are the interesting result.
 
 **Resources.**
-- [Advances in Financial Machine Learning (free chapters)](https://github.com/BlackArbsCEO/Adv_Fin_ML_Book)
-- [Machine Learning for Asset Managers](https://www.cambridge.org/core/books/machine-learning-for-asset-managers/9B0BB8F0E4B62B1A9BC1CE0F5C1B4C0F)
-- [Quantitative Trading (Ernest Chan)](https://www.amazon.com/Quantitative-Trading-Algorithmic-Trading/dp/1610400397)
-- [ML for Trading (free repo)](https://github.com/kiwilson/ML4Trading)
-- [FinRL documentation](https://docs.finrl.ai/)
-- [CCKS (LSEG/Refinitiv) data](https://www.lseg.com/en/ftse-russell/join-ccks)
+- [Advances in Financial Machine Learning (free chapters)](https://github.com/BlackArbsCEO/Adv_Fin_ML_Exercises)
+- [Machine Learning for Asset Managers](https://www.packtpub.com/en-gb/product/machine-learning-for-asset-managers-9781803246128)
+- [Quantitative Trading (Ernest Chan)](https://www.wiley.com/en-us/-p-9781394428229) — the revised second edition, with updated backtests and Python examples
+- [Chan's blog](http://epchan.blogspot.com) — where he writes about what actually works in practice
+- [Machine Learning for Trading (code repo)](https://github.com/stefan-jansen/machine-learning-for-trading) — Jansen, 3rd edition: 27 chapters and nine case studies, from data sourcing to live execution
+- [FinRL documentation](https://finrl.readthedocs.io/en/stable/)
+- [CCKS (LSEG/Refinitiv) data](https://www.lseg.com/en/ftse-russell)
 
 ## Financial Analytics and Algorithmic Trading
 
@@ -112,8 +114,8 @@ Research            Topic in Financial Computing
 - [Algorithmic Trading and DMA](https://www.amazon.com/Algorithmic-Trading-DMA-introduction/dp/0956399207) — the standard reference
 - [Trading and Exchanges](https://global.oup.com/academic/product/trading-and-exchanges-9780195144703) — free PDF
 - [MIT 15.433 Investments](https://ocw.mit.edu/courses/15-433-investments-spring-2003/)
-- [Quantitative Finance with Python](https://github.com/canteroy/pyqf)
-- [Predictable Inefficiencies in Market Prices (a practical guide)](https://www.alexanderhay.com/)
+- [Python for Quantitative Finance](https://github.com/yhilpisch/py4qf) — Hilpisch's workshop notebooks, runnable in Colab
+- [MIT 15.433 Investments lecture notes](https://ocw.mit.edu/courses/15-433-investments-spring-2003/pages/lecture-notes/)
 
 ## FinTech and Digital Currencies
 
@@ -142,7 +144,7 @@ Research            Topic in Financial Computing
 
 **Resources.**
 - [HKMA Fintech resources](https://www.hkma.gov.hk/eng/key-functions/international-financial-centre/fintech/)
-- [SFC virtual asset trading guidelines](https://www.sfc.hk/en/Regulatory-functions/Virtual-assets)
+- [SFC virtual asset trading guidelines](https://www.sfc.hk/en/Welcome-to-the-Fintech-Contact-Point/Virtual-assets/Virtual-asset-trading-platforms-operators)
 - [FATF virtual asset guidance](https://www.fatf-gafi.org/en/topics/virtual-assets.html)
 - [BIS reports on digital currencies](https://www.bis.org/topic/fintech.htm)
 - [FSB virtual asset monitoring](https://www.fsb.org/2023/07/)
@@ -180,7 +182,7 @@ Research            Topic in Financial Computing
 - [Bitcoin whitepaper](https://bitcoin.org/bitcoin.pdf)
 - [Ethereum whitepaper](https://ethereum.org/en/whitepaper/)
 - [Mastering Ethereum](https://github.com/ethereumbook/ethereumbook) — free book
-- [MIT 6.5840 Distributed Systems](https://pdos.csail.mit.edu/6.5840/2023/schedule.html) — the consensus foundation
+- [MIT 6.5840 Distributed Systems](https://pdos.csail.mit.edu/6.5840/schedule.html) — the consensus foundation
 - [Zcash whitepaper (zk-SNARKs)](https://z.cash/technology/)
 - [Hyperledger Fabric docs](https://hyperledger-fabric.readthedocs.io/)
 
@@ -247,7 +249,7 @@ Research            Topic in Financial Computing
 
 **Resources.**
 - [BIS annual economic reports on digital currencies](https://www.bis.org/publ/arpdf/ar2023e3.htm)
-- [HKMA Project Ensemble](https://www.hkma.gov.hk/eng/key-functions/international-financial-centre/fintech/project-ensemble/)
+- [HKMA Project Ensemble](https://gov.hkma.hk/eng/key-functions/international-financial-centre/fintech/central-bank-digital-currency/index.html) — the tokenised-money sandbox, now in its pilot phase
 - [HKMA tokenised deposits announcements](https://www.hkma.gov.hk/eng/news-and-media/press-releases/)
 - [World Economic Forum digital assets reports](https://www.weforum.org/publications/digital-assets/)
 - [IMF digital currency work](https://www.imf.org/en/Topics/fintech)
@@ -281,8 +283,8 @@ Research            Topic in Financial Computing
 **Hands-on exercise.** Build a dashboard for on-chain market activity: daily transaction volume by category, wallet concentration over time, and flow between major entities. Design it so a reader without domain knowledge can draw the correct conclusion, and test that by showing it to someone outside the field.
 
 **Resources.**
-- [Visualization: A Computational Perspective](https://www.cs.unm.edu/~schubert/vis2020/slides/vis2020.pdf) — free slides
-- [MIT 6.859 / 6.872 Visualization](https://visp.csail.mit.edu/)
+- [Data Visualization: Principles and Practice (Telea)](https://www.cs.rug.nl/svcg/DataVisualizationBook/) — free slides for the whole book, split into spatial and information visualisation sets
+- [MIT 6.859 / 6.872 Visualization](https://vis.csail.mit.edu/classes/6.859/)
 - [Data Visualization: A Practical Introduction (free online)](https://ncase.me/)
 - [From Data to Viz](https://www.data-to-viz.com/) — the decision tree
 - [Observable Plot documentation](https://observablehq.com/plot/)
@@ -301,3 +303,7 @@ Research            Topic in Financial Computing
 - [Journal of Financial Econometrics](https://academic.oup.com/jfec)
 - [Quantitative Finance journal](https://www.tandfonline.com/journals/quantfin)
 - [AQR Insights](https://www.aqr.com/Insights) — free research library
+
+---
+
+**Continue reading.** [Structure and Streams](../structure/) · [Data and Systems](../data-systems/) · [Projects](../../projects/)

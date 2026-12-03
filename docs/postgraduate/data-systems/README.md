@@ -46,8 +46,8 @@ Systems              Cluster and Cloud Computing
 - [CMU 15-445 (Spring 2025)](https://15445.courses.cs.cmu.edu/spring2025/schedule.html)
 - [CMU 15-445 Project: BusTub](https://15445.courses.cs.cmu.edu/fall2026/project1/)
 - [BusTub educational DBMS on GitHub](https://github.com/cmu-db/bustub)
-- [Database System Concepts](https://www.cs.cmu.edu/~15445/courses/notes/) — the standard textbook
-- [CMU 15-795 Advanced Database Systems](https://15445.courses.cs.cmu.edu/adv/)
+- [Database System Concepts](https://15445.courses.cs.cmu.edu/fall2026/) — the standard textbook, with the course schedule that shows how it is actually taught
+- [CMU 15-795 Advanced Database Systems](https://www.cs.cmu.edu/~15721-f25/)
 
 ## Big Data Management
 
@@ -76,11 +76,11 @@ Systems              Cluster and Cloud Computing
 
 **Resources.**
 - [CMU 15-445 lectures on storage and execution](https://15445.courses.cs.cmu.edu/fall2026/schedule.html)
-- [DuckDB architecture](https://duckdb.org/2023/05/31/duckdb-architecture.html) — a very readable modern engine
+- [DuckDB architecture](https://www.duckdb.org/2026/11/10/ducks-in-a-column) — a very readable modern engine
 - [Apache Arrow documentation](https://arrow.apache.org/docs/)
 - [Parquet format documentation](https://parquet.apache.org/docs/)
 - [Spark: The Definitive Guide (free chapters)](https://www.oreilly.com/library/view/spark-the-definitive/9781492050032/)
-- [Flink documentation](https://flink.apache.org/flink-docs-stable/)
+- [Flink documentation](https://nightlies.apache.org/flink/flink-docs-stable/docs/dev/overview/)
 - [Designing Data-Intensive Applications (free excerpts)](https://dataintensive.net/)
 
 ## Management of Complex Data Types
@@ -110,12 +110,12 @@ Systems              Cluster and Cloud Computing
 **Hands-on exercise.** Build a vector search engine from scratch: an HNSW index over embeddings, with a recall benchmark against brute-force search. Then expose it behind an API and build a semantic search over a document collection.
 
 **Resources.**
-- [Neo4j GQL documentation](https://neo4j.com/docs/graph-query-language-manual/)
+- [Neo4j GQL documentation](https://neo4j.com/docs/cypher-manual/current/)
 - [Gremlin documentation](https://tinkerpop.apache.org/docs/current/reference/)
 - [Faiss documentation](https://faiss.ai/) — vector search
 - [Pinecone ANN benchmarks](https://ann-benchmarks.com/) — the reference benchmark suite
 - [Elasticsearch reference](https://www.elastic.co/guide/en/elasticsearch/reference/current/index.html)
-- [Database System Concepts](https://www.cs.cmu.edu/~15445/courses/notes/)
+- [Database System Concepts](https://15445.courses.cs.cmu.edu/)
 
 ## Cluster and Cloud Computing
 
@@ -152,3 +152,7 @@ Systems              Cluster and Cloud Computing
 - [AWS Well-Architected Framework](https://aws.amazon.com/architecture/well-architected/)
 - [Google Cloud Architecture Framework](https://cloud.google.com/architecture/framework)
 - [Site Reliability Engineering (free)](https://sre.google/books/)
+
+---
+
+**Continue reading.** [Structure and Streams](../structure/) · [Financial Computing and Web3](../fintech-web3/) · [Projects](../../projects/)

@@ -19,7 +19,7 @@ Proofs, combinatorics, graphs, and number theory. With exams and solutions.
 
 **MIT 6.004 Computation Structures**
 From transistors to a working processor. Lecture notes, worksheets, and eleven labs.
-[computationstructures.github.io](https://computationstructures.github.io/course/)
+[computationstructures.org](https://computationstructures.org/)
 [Full lecture notes PDF](https://computationstructures.org/lectures/lectures.pdf)
 
 **MIT 6.1810 Operating System Engineering**
@@ -34,15 +34,15 @@ Classic AI: search, constraints, logic, planning, probabilistic reasoning.
 **MIT 6.858 Computer Systems Security**
 Security through real labs: exploitation, cryptography, and protocol analysis.
 [pdos.csail.mit.edu/6.858](https://pdos.csail.mit.edu/6.858/2023/)
-[OCW version](https://ocw.mit.edu/courses/6-858-computer-systems-security-fall-2023/)
+[OCW version](https://ocw.mit.edu/courses/6-858-computer-systems-security-fall-2014/)
 
 **MIT 6.041 Probabilistic Systems Analysis**
 The MIT 6.041 style: the full undergraduate probability course. Good for building rigorous foundations.
 [ocw.mit.edu](https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/)
 
-**MIT 6.102 Software Construction**
+**MIT 6.005 Elements of Software Construction**
 How to write code that other people can read and change.
-[ocw.mit.edu](https://ocw.mit.edu/courses/6-102-software-construction-fall-2010/)
+[ocw.mit.edu](https://ocw.mit.edu/courses/6-005-elements-of-software-construction-fall-2008/)
 
 **MIT 6.041 / 6.042 / 6.046 / 6.006 / 6.033 / 6.035**
 MIT's OCW has the complete 6.x catalogue. If a course here is listed, the OCW version is worth checking for notes and assignments.
@@ -56,9 +56,9 @@ Numerical methods for scientists and engineers.
 The standard calculus and linear algebra courses, with the recitations that make them work.
 [calculus](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/) · [linear algebra](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/)
 
-**MIT 6.041 / 6.851 / 6.851 Advanced Data Structures**
+**MIT 6.041 Probabilistic Systems Analysis** and **6.851 Advanced Data Structures**
 Advanced data structures for the algorithms sequence.
-[ocw.mit.edu](https://ocw.mit.edu/courses/6-851-advanced-data-structures-fall-2012/)
+[ocw.mit.edu](https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/)
 
 ## Databases
 
@@ -74,7 +74,7 @@ Notes, discussion slides, and exam prep materials.
 
 **CMU 15-795 Advanced Database Systems**
 Research-level: storage engines, vectorised execution, and distributed systems.
-[15445.courses.cs.cmu.edu/adv](https://15445.courses.cs.cmu.edu/adv/)
+[15445.courses.cs.cmu.edu/adv](https://www.cs.cmu.edu/~15721-f25/)
 
 ## Machine Learning and AI
 
@@ -109,9 +109,9 @@ The classic, with Andrew Ng's lecture notes.
 The best public AI course materials: search, MDPs, machine learning, and the Berkeley pomdp domain.
 [inst.eecs.berkeley.edu/~cs188](https://inst.eecs.berkeley.edu/~cs188/sp24/)
 
-**Berkeley CS285 Deep Reinforcement Learning**
+**Berkeley CS294-112 Deep Reinforcement Learning**
 Advanced deep RL with Sergey Levine.
-[rail-berkeley.github.io](https://rail-berkeley.github.io/rlcourse/)
+[rail.eecs.berkeley.edu](https://rail.eecs.berkeley.edu/deeprlcourse-fa18/)
 
 **Stanford CS221 Artificial Intelligence**
 Modern AI with slides and notes covering the same ground as CS188.
@@ -121,8 +121,8 @@ Modern AI with slides and notes covering the same ground as CS188.
 Top-down: train a working model first, understand it later.
 [course.fast.ai](https://course.fast.ai/)
 
-**MIT 6.3700 Quantum Information Science I**
-[ocw.mit.edu](https://ocw.mit.edu/courses/6-3700-quantum-information-science-i-spring-2024/)
+**MIT 18.435J Quantum Computation** and **6.3700 Quantum Information Science I**
+[ocw.mit.edu](https://ocw.mit.edu/courses/18-435j-quantum-computation-fall-2003/)
 
 ## Systems and Networking
 
@@ -135,13 +135,13 @@ Build your own TCP stack. The best networking course.
 Profiling, latency, caching, and parallelism.
 [ocw.mit.edu](https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/)
 
-**MIT 6.186 Introduction to Parallel Programming**
+**MIT 12.950 Parallel Programming for Multicore Machines**
 OpenMP, CUDA, and parallel patterns.
-[ocw.mit.edu](https://ocw.mit.edu/courses/6-186-introduction-to-parallel-programming-spring-2012/)
+[ocw.mit.edu](https://ocw.mit.edu/courses/12-950-parallel-programming-for-multicore-machines-using-openmp-and-mpi-january-iap-2010/)
 
 **MIT 6.5840 Distributed Systems**
 The Raft paper, fault injection labs, and a real distributed key-value store.
-[pdos.csail.mit.edu/6.5840](https://pdos.csail.mit.edu/6.5840/2023/schedule.html)
+[pdos.csail.mit.edu/6.5840](https://pdos.csail.mit.edu/6.5840/schedule.html)
 
 **Stanford CS144 and CS244B Advanced Topics in Networking**
 Optional follow-on. [CS244B](https://cs244b.stanford.edu/)
@@ -156,13 +156,13 @@ The compiler course: lexing, parsing, IR, and codegen.
 The SICP course.
 [ocw.mit.edu](https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/)
 
-**MIT 6.1930 Functional Programming**
+**MIT 6.001 Structure and Interpretation of Computer Programs**
 Functional programming in Scheme.
-[ocw.mit.edu](https://ocw.mit.edu/courses/6-1930-functional-programming-scheme-fall-2005/)
+[ocw.mit.edu](https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/)
 
 **MIT 6.821 Programming Language Pragmatics**
 Type systems and language design across languages.
-[ocw.mit.edu](https://ocw.mit.edu/courses/6-821-programming-language-pragmatics-fall-2010/)
+[ocw.mit.edu](https://ocw.mit.edu/courses/6-821-programming-languages-fall-2002/)
 
 **Stanford CS143 Introduction to Compilers**
 [web.stanford.edu/class/cs143](https://web.stanford.edu/class/cs143/)
@@ -173,30 +173,33 @@ Type systems and language design across languages.
 The modern HCI course with assignment briefs.
 [web.stanford.edu/class/cs247](https://web.stanford.edu/class/cs247/)
 
-**MIT 6.815 User Interface Design**
-[ocw.mit.edu](https://ocw.mit.edu/courses/6-815-user-interface-design-fall-2010/)
+**MIT 6.831 User Interface Design and Implementation**
+[ocw.mit.edu](https://ocw.mit.edu/courses/6-831-user-interface-design-and-implementation-spring-2011/)
 
 **MIT 6.859 / 6.872 Visualization**
-[visp.csail.mit.edu](https://visp.csail.mit.edu/)
+[visp.csail.mit.edu](https://vis.csail.mit.edu/classes/6.859/)
 
 ## Graphics and Vision
 
 **MIT 6.837 Computer Graphics**
-[ocw.mit.edu](https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2010/)
+[ocw.mit.edu](https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2012/)
 
-**MIT 6.874 Computational Functional Genomics**
-[ocw.mit.edu](https://ocw.mit.edu/courses/6-874-computational-functional-genomics-fall-2014/)
+**MIT 7.90J Computational Functional Genomics**
+[ocw.mit.edu](https://ocw.mit.edu/courses/7-90j-computational-functional-genomics-spring-2005/)
 
 **MIT 6.941 Robotics: Science and Systems**
-[ocw.mit.edu](https://ocw.mit.edu/courses/6-941-robotics-science-and-systems-fall-2013/)
+[ocw.mit.edu](https://ocw.mit.edu/courses/6-4210-robotic-manipulation-fall-2022/)
 
 **Stanford CS224U Natural Language Understanding**
 [web.stanford.edu/class/cs224u](https://web.stanford.edu/class/cs224u/)
 
 ## Finance and Quant
 
-**MIT 6.251J Market Microstructure**
-[ocw.mit.edu](https://ocw.mit.edu/courses/6-251j-market-microstructure-fall-2011/)
+**Oxford Market Microstructure and Algorithmic Trading**
+[ox.ac.uk](https://courses.maths.ox.ac.uk/course/info.php?id=6483)
+
+**MIT 15.450 Analytics of Finance**
+[ocw.mit.edu](https://ocw.mit.edu/courses/15-450-analytics-of-finance-fall-2010/)
 
 **MIT 15.433 Investments**
 [ocw.mit.edu](https://ocw.mit.edu/courses/15-433-investments-spring-2003/)

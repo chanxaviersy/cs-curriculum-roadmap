@@ -1,0 +1,51 @@
+name: Bug report
+description: A link is broken, a page is wrong, or something does not make sense
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting this. A broken link is the most useful kind of report, because it affects everyone who follows the roadmap.
+
+  - type: input
+    id: page
+    attributes:
+      label: Which page?
+      description: The file path or URL of the page with the problem
+      placeholder: docs/undergraduate/core-courses/README.md
+    validations:
+      required: true
+
+  - type: input
+    id: link
+    attributes:
+      label: Which link?
+      description: The link text or URL that is broken, if it is a link problem
+      placeholder: https://example.com/broken
+    validations:
+      required: false
+
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong?
+      description: What did you expect, and what did you find instead
+    validations:
+      required: true
+
+  - type: input
+    id: replacement
+    attributes:
+      label: Suggested replacement
+      description: If you found a working link for the same resource, please include it
+      placeholder: https://example.com/working
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I checked that the replacement link resolves.
+          required: false

@@ -5,7 +5,7 @@ The books worth owning. Each entry says what the book is genuinely good at, and 
 ## Foundations
 
 **Structure and Interpretation of Computer Programs (Abelson, Sussman)**
-The book that makes you a better programmer by teaching you to reason about programs rather than write them. Free online.
+The book that makes you a better programmer by teaching you to reason about programs rather than write them. Free online. The second edition (with the Java and Python translations) is the one to use if you want modern examples.
 - Good at: the idea that programs are data, the evaluator as an object, and the discipline of small composable abstractions
 - Weak at: dated Scheme examples; some chapters read as exercises in philosophy
 - Free at [MIT Press open access](https://mitpress.mit.edu/sites/default/files/sicp/index.html)
@@ -26,9 +26,6 @@ Discrete mathematics for people who will use it. The bridge between "mathematics
 - Good at: the recurrence section alone justifies the book
 - Weak at: the tone takes a while to settle
 - Free PDF available from Keith Devin
-
-**Structure and Interpretation of Computer Programs, second edition**
-Same as above, updated.
 
 ## Systems
 
@@ -82,13 +79,13 @@ The deeper, more protocol-centric alternative.
 The standard text. Clear, thorough, and it includes real SQL practice.
 - Good at: the textbook structure that most courses follow
 - Weak at: less on modern distributed and analytical systems
-- [Free slides](https://www.cs.cmu.edu/~15445/courses/notes/)
+- [Free slides](https://15445.courses.cs.cmu.edu/)
 
 **Designing Data-Intensive Applications** covers the modern side better.
 
 **The Art of PostgreSQL (Dmitry Dolgov)**
 Free. A practical, opinionated guide to using Postgres well, including indexing and query planning.
-- Free at [postgrespro.com/education](https://postgrespro.com/education)
+- Free at [postgrespro.com/education](https://www.postgrespro.com/education/)
 
 ## Machine Learning and AI
 
@@ -96,7 +93,7 @@ Free. A practical, opinionated guide to using Postgres well, including indexing 
 The best mathematical introduction. Every equation earns its place.
 - Good at: the Bayesian framing and the clear treatment of linear models and Gaussian processes
 - Weak at: limited coverage of modern deep learning
-- [Free PDF](https://www.microsoft.com/en-us/research/wp-content/uploads/2007/01/prml-book.pdf)
+- [Free PDF](https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf)
 
 **An Introduction to Statistical Learning (James, Witten, Hastie, Tibshirani)**
 More accessible, with Python labs. The right first book.
@@ -125,7 +122,7 @@ Free, interactive, with runnable code in PyTorch and MXNet. Better for hands-on 
 Free and practical. Builds LLM applications rather than teaching theory.
 - Good at: the applied, task-oriented approach with working code
 - Weak at: little theory
-- [handsOnLLM](https://github.com/Hands-On-Large-Language-Models)
+- [handsOnLLM](https://github.com/HandsOnLLM/Hands-On-Large-Language-Models)
 
 **The Alignment Problem (Brian Christian)**
 Required reading if you work on AI safety. Not technical, and it will change how you think about the field.
@@ -152,7 +149,7 @@ The best book for understanding web vulnerabilities technically rather than by c
 **The Tangled Web (Michał Zalewski)**
 How browser security actually works, and how the boundaries keep failing.
 - Good at: the sandboxing model and the history of the mess
-- [Free PDF](https://lcamtuf.coredump.cx/tangledweb/)
+- [Free PDF](https://archive.org/details/thetangledwebaguidetosecuringmodernwebapplications)
 
 ## Graphics and Vision
 
@@ -190,7 +187,7 @@ How browser security actually works, and how the boundaries keep failing.
 **Refactoring, 2nd edition (Fowler, Evans)
 **The catalogue of safe transformations.
 - Good at: the refactoring recipes and the discipline of small steps
-- [refactoring.com](https://www.refactoring.com/catalog/Refactoring-2nd-Edition.html)
+- [refactoring.com](https://martinfowler.com/books/refactoring.html)
 
 **The Pragmatic Programmer (Hunt, Thomas)
 **The book about being a working developer. Practical and unfussy.
@@ -200,7 +197,7 @@ How browser security actually works, and how the boundaries keep failing.
 **Software Engineering at Google (Winters, Manshneck, Wright)
 **Free online. How a large organisation actually does it.
 - Good at: the code review and testing chapters
-- Free at [abseil.io](https://abseil.io/resources/swe-book/html/)
+- Free at [abseil.io](https://abseil.io/resources/swe-book)
 
 **Accelerate (Forsgren, Humble, Kim)
 **The research behind DORA metrics. Changes how you think about delivery.
@@ -222,7 +219,7 @@ How browser security actually works, and how the boundaries keep failing.
 **Advanced, and the chapters on backtest overfitting and the Deflated Sharpe Ratio are worth the whole book.
 - Good at: the statistical discipline the field mostly lacks
 - Weak at: assumes you already have the foundations
-- [Free chapters](https://github.com/BlackArbsCEO/Adv_Fin_ML_Book)
+- [Free chapters](https://github.com/BlackArbsCEO/Adv_Fin_ML_Exercises)
 
 **Quantitative Trading (Ernest Chan)
 **Accessible introduction to backtesting and strategy construction.
@@ -232,7 +229,7 @@ How browser security actually works, and how the boundaries keep failing.
 **Learn You a Haskell for Great Good (Miran Lipovača)
 **Free, friendly, and genuinely good.
 - Good at: building intuition for monads without assuming the reader
-- [learnyouahaskell.com](http://learnyouahaskell.com/)
+- [learnyouahaskell.com](https://www.haskell.org/onlinereport/)
 
 **Programming in Haskell (Hutton, Jones)
 **Free PDF. The cleaner academic treatment.
