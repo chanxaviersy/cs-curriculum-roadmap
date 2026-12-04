@@ -36,6 +36,66 @@ Postgraduate (MSc in Computer Science)
 | Targeting vision or graphics | [Postgraduate Multimedia](docs/postgraduate/multimedia/) |
 | Deciding which stream to take | [MSc Structure and Streams](docs/postgraduate/structure/) |
 
+---
+
+## 繁體中文（香港）
+
+一份開放嘅、自學式電腦科學學位路線圖，圍繞香港大學嘅電腦科學工程學士（`BEng in Computer Science`）同電腦科學碩士（`MSc in Computer Science`）學制編排。
+
+之所以以港大做參考院校，係因為佢行緊香港常見嘅英文授課課程；不過呢度嘅課程次序同樣適用於任何相近嘅學位課程。每一頁都會講明呢門課實際上教咩嘢、讀完應該做到啲咩，同埋可以用邊啲公開資源去學。全站**唔會**複製任何港大嘅課程代號、講義、考試卷或者其他受版權保護嘅內容。
+
+> **範圍說明。** 呢份係路線圖，唔係教科書。每一頁都只係指向免費嘅公開講義、開放課程教材同學術論文，睇書同做練習都要靠你自己。
+
+**課程架構**
+
+```text
+本科（BEng in Computer Science）
+├── 工程基礎      程式設計、數學、電子學
+├── 核心課程      必修嘅 9 門
+├── 選修課程      6 個範疇之中揀 6 門
+└── 畢業專案      最後一年嘅專案 + 實習
+
+碩士（MSc in Computer Science）
+├── 核心課程      機器學習、NLP、LLM、保安、系統
+├── 專修方向      AI 與去中心化 / 網絡保安 / 金融計算 / 多媒體
+└── 畢業專案      12 學分專案或實習
+```
+
+**由邊度開始**
+
+| 如果你係 | 建議由呢度開始 |
+| --- | --- |
+| 完全未接觸過程式設計 | [工程基礎](docs/undergraduate/engineering-foundations/) |
+| 識 Python，想讀核心科目 | [核心課程](docs/undergraduate/core-courses/) |
+| 想概覽成個學科範疇 | [選修課程](docs/undergraduate/electives/) |
+| 正在規劃最後一年嘅專案 | [畢業專案與實習](docs/undergraduate/capstone/) |
+| 想做 LLM 同 agent 相關方向 | [碩士 AI 與機器學習](docs/postgraduate/ai-ml/) |
+| 想做保安方向 | [碩士網絡保安](docs/postgraduate/security/) |
+| 想做量化或者金融科技 | [碩士金融計算與 Web3](docs/postgraduate/fintech-web3/) |
+| 想做數據基建 | [碩士數據與系統](docs/postgraduate/data-systems/) |
+| 想做視覺或者圖像 | [碩士多媒體](docs/postgraduate/multimedia/) |
+| 未決定行邊條專修方向 | [碩士學制與專修方向](docs/postgraduate/structure/) |
+
+**建議嘅專案里程碑**
+
+每一頁課程都會連去一個動手做嘅練習。其中六個係設計成作品集專案：三個屬於本科序列，三個屬於碩士序列。先做本科嗰三個 —— 佢哋教嘅基礎，就係之後嗰啲專案所建基於嘅嘢。
+
+**本科**
+
+- **CampusMart** —— 全堆疊交易平台，由頭到尾展示網頁工程
+- **PayGuard** —— 即時欺詐偵測，展示串流數據上面嘅應用機器學習
+- **DocQA** —— 檢索增強問答，展示現代 NLP 架構
+
+**碩士**
+
+- **RegulaRAG** —— 針對金融法規嘅檢索增強問答，展示生產級 LLM pipeline 設計
+- **AgentShield** —— 針對會用工具嘅 agent 嘅提示注入防護，展示 AI 保安工程
+- **MarketAgent** —— 多模態、事件驅動嘅交易簡報，展示金融計算專修方向
+
+完整嘅專案說明見 [docs/projects/](docs/projects/)。
+
+---
+
 ## All pages
 
 | Section | Page |
